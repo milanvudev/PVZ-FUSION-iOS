@@ -1,0 +1,5184 @@
+{
+  "PlantType": [
+    {
+      "name": "Nothing",
+      "value": 67239937
+    },
+    {
+      "name": "Peashooter",
+      "value": 100925952
+    },
+    {
+      "name": "SunFlower",
+      "value": 134611970
+    },
+    {
+      "name": "CherryBomb",
+      "value": 168297988
+    },
+    {
+      "name": "WallNut",
+      "value": 201984006
+    },
+    {
+      "name": "PotatoMine",
+      "value": 235670024
+    },
+    {
+      "name": "Chomper",
+      "value": 269356042
+    },
+    {
+      "name": "SmallPuff",
+      "value": 303042060
+    },
+    {
+      "name": "FumeShroom",
+      "value": 336728078
+    },
+    {
+      "name": "HypnoShroom",
+      "value": 370414096
+    },
+    {
+      "name": "ScaredyShroom",
+      "value": 404100114
+    },
+    {
+      "name": "IceShroom",
+      "value": 437786132
+    },
+    {
+      "name": "DoomShroom",
+      "value": 471472150
+    },
+    {
+      "name": "LilyPad",
+      "value": 505158168
+    },
+    {
+      "name": "Squash",
+      "value": 538844186
+    },
+    {
+      "name": "ThreePeater",
+      "value": 572530204
+    },
+    {
+      "name": "Tanglekelp",
+      "value": 606216222
+    },
+    {
+      "name": "Jalapeno",
+      "value": 639902240
+    },
+    {
+      "name": "Caltrop",
+      "value": 673588258
+    },
+    {
+      "name": "TorchWood",
+      "value": 707274276
+    },
+    {
+      "name": "SeaShroom",
+      "value": 740960294
+    },
+    {
+      "name": "Plantern",
+      "value": 774646312
+    },
+    {
+      "name": "Cactus",
+      "value": 808332330
+    },
+    {
+      "name": "Blover",
+      "value": 842018348
+    },
+    {
+      "name": "StarFruit",
+      "value": 875704366
+    },
+    {
+      "name": "Pumpkin",
+      "value": 909390384
+    },
+    {
+      "name": "Magnetshroom",
+      "value": 943076402
+    },
+    {
+      "name": "Cabbagepult",
+      "value": 976762420
+    },
+    {
+      "name": "Pot",
+      "value": 1010448438
+    },
+    {
+      "name": "Cornpult",
+      "value": 1044134456
+    },
+    {
+      "name": "Garlic",
+      "value": 1077820474
+    },
+    {
+      "name": "Umbrellaleaf",
+      "value": 1111506492
+    },
+    {
+      "name": "Marigold",
+      "value": 1145192510
+    },
+    {
+      "name": "Melonpult",
+      "value": 1178878528
+    },
+    {
+      "name": "Shulkflower",
+      "value": 1212564546
+    },
+    {
+      "name": "ElectricOnion",
+      "value": 1246250564
+    },
+    {
+      "name": "PineFurnace",
+      "value": 1279936582
+    },
+    {
+      "name": "SpruceShooter",
+      "value": 1313622600
+    },
+    {
+      "name": "IceLotus",
+      "value": 1347308618
+    },
+    {
+      "name": "WaterAloes",
+      "value": 1380994636
+    },
+    {
+      "name": "Bamboo",
+      "value": 1414680654
+    },
+    {
+      "name": "Thorns",
+      "value": 1448366672
+    },
+    {
+      "name": "TumbleSnow",
+      "value": 1482052690
+    },
+    {
+      "name": "Swordshroom",
+      "value": -2124917164
+    },
+    {
+      "name": "Shieldshroom",
+      "value": -1535027114
+    },
+    {
+      "name": "Lichen",
+      "value": -2119925416
+    },
+    {
+      "name": "Paintingflower",
+      "value": -1501453183
+    },
+    {
+      "name": "CoffeeBean",
+      "value": -1467898239
+    },
+    {
+      "name": "JackboxPlant",
+      "value": -1434343295
+    },
+    {
+      "name": "PickaxePlant",
+      "value": -1400788351
+    },
+    {
+      "name": "PortalPlant",
+      "value": -1367233407
+    },
+    {
+      "name": "MachineShardPlant",
+      "value": -1333678463
+    },
+    {
+      "name": "SuperMachineShardPlant",
+      "value": -1300123519
+    },
+    {
+      "name": "HolographicPlant",
+      "value": -1266568575
+    },
+    {
+      "name": "Pudding",
+      "value": -1233013631
+    },
+    {
+      "name": "VectorPlant",
+      "value": -1199458687
+    },
+    {
+      "name": "GoldScaryPot",
+      "value": -1165903743
+    },
+    {
+      "name": "MixAnim",
+      "value": -1132348799
+    },
+    {
+      "name": "Firecracker",
+      "value": -1098793855
+    },
+    {
+      "name": "Apple",
+      "value": -1065238911
+    },
+    {
+      "name": "BucketPlant",
+      "value": -1031683967
+    },
+    {
+      "name": "HelmetPlant",
+      "value": -998129023
+    },
+    {
+      "name": "XXSPot",
+      "value": -964574079
+    },
+    {
+      "name": "DiamondImitater",
+      "value": -931019135
+    },
+    {
+      "name": "ZombieEndoFlame",
+      "value": -897464191
+    },
+    {
+      "name": "LuckyBlover",
+      "value": -863909247
+    },
+    {
+      "name": "FireSunshroom_a",
+      "value": -830354303
+    },
+    {
+      "name": "FireSunshroom_b",
+      "value": -796799359
+    },
+    {
+      "name": "FireSunshroom_c",
+      "value": -763244415
+    },
+    {
+      "name": "SnowPresent",
+      "value": -729689471
+    },
+    {
+      "name": "DiamondPotatoNut",
+      "value": -696134527
+    },
+    {
+      "name": "PassionFruit",
+      "value": -662579583
+    },
+    {
+      "name": "FrozenPear",
+      "value": -629024639
+    },
+    {
+      "name": "IcePeach",
+      "value": -595469695
+    },
+    {
+      "name": "Chrysantheautumn",
+      "value": -561914751
+    },
+    {
+      "name": "Gravebuster",
+      "value": -528359807
+    },
+    {
+      "name": "ObsidianWheat",
+      "value": -494804863
+    },
+    {
+      "name": "IceBean",
+      "value": -461249919
+    },
+    {
+      "name": "EndoFlameGirl",
+      "value": -427694975
+    },
+    {
+      "name": "Hamburger",
+      "value": -394140031
+    },
+    {
+      "name": "MixBomb",
+      "value": -360585087
+    },
+    {
+      "name": "Imitater",
+      "value": -327030143
+    },
+    {
+      "name": "MagnetBox",
+      "value": -293475199
+    },
+    {
+      "name": "MagnetInterface",
+      "value": -259920255
+    },
+    {
+      "name": "Squalour",
+      "value": -226365311
+    },
+    {
+      "name": "SwordStar",
+      "value": -192810367
+    },
+    {
+      "name": "PresentZombie",
+      "value": -159255423
+    },
+    {
+      "name": "BigSunNut",
+      "value": -125700479
+    },
+    {
+      "name": "CattailGirl",
+      "value": -92145535
+    },
+    {
+      "name": "Wheat",
+      "value": -58590591
+    },
+    {
+      "name": "EndoFlame",
+      "value": -25035647
+    },
+    {
+      "name": "BigWallNut",
+      "value": 8584833
+    },
+    {
+      "name": "Present",
+      "value": 42074242
+    },
+    {
+      "name": "Pit",
+      "value": 75629186
+    },
+    {
+      "name": "Refrash",
+      "value": 109184130
+    },
+    {
+      "name": "Extract_single",
+      "value": 142739074
+    },
+    {
+      "name": "Extract_ten",
+      "value": 176294018
+    },
+    {
+      "name": "Synergy_蘑菇岛",
+      "value": 209848962
+    },
+    {
+      "name": "Synergy_后院守卫",
+      "value": 243403906
+    },
+    {
+      "name": "Synergy_寰宇",
+      "value": 276958850
+    },
+    {
+      "name": "Synergy_爆破王",
+      "value": 310513794
+    },
+    {
+      "name": "Synergy_磁力科技",
+      "value": 344068738
+    },
+    {
+      "name": "Synergy_持续伤害",
+      "value": 377623682
+    },
+    {
+      "name": "Synergy_召唤师",
+      "value": 411178626
+    },
+    {
+      "name": "Synergy_魅惑僵尸",
+      "value": 444733570
+    },
+    {
+      "name": "Synergy_阳光反应器",
+      "value": 478288514
+    },
+    {
+      "name": "Synergy_锤子",
+      "value": 511843458
+    },
+    {
+      "name": "Synergy_迷你领袖",
+      "value": 545398402
+    },
+    {
+      "name": "Synergy_月光反应器",
+      "value": 578953346
+    },
+    {
+      "name": "Synergy_业火",
+      "value": 612508290
+    },
+    {
+      "name": "Synergy_机械飞船",
+      "value": 646063234
+    },
+    {
+      "name": "Synergy_天罚",
+      "value": 1484924546
+    },
+    {
+      "name": "AbyssSwordStar",
+      "value": 1518491778
+    },
+    {
+      "name": "UltimateMinigun",
+      "value": 1552046722
+    },
+    {
+      "name": "UltimateRedLunar",
+      "value": 1585601666
+    },
+    {
+      "name": "ImitateWheat",
+      "value": 1619156610
+    },
+    {
+      "name": "SolarSunflower",
+      "value": 1652711554
+    },
+    {
+      "name": "UltimateHypnoDoom",
+      "value": 1686266498
+    },
+    {
+      "name": "UltimatePoisonFume",
+      "value": 1719821442
+    },
+    {
+      "name": "AcientSunNut",
+      "value": 1753376386
+    },
+    {
+      "name": "BedRockTallNut",
+      "value": 1786931330
+    },
+    {
+      "name": "UltimateSniperGatling",
+      "value": 1820486274
+    },
+    {
+      "name": "UltimateMachineNut",
+      "value": 1854041218
+    },
+    {
+      "name": "UltimateHolyStar",
+      "value": 1887596162
+    },
+    {
+      "name": "UltimateJalaGatling",
+      "value": 1921151106
+    },
+    {
+      "name": "BlackHoleTorch",
+      "value": 1954706050
+    },
+    {
+      "name": "FearlessCattail",
+      "value": -1132301182
+    },
+    {
+      "name": "Tower_peasunflower",
+      "value": -1098728318
+    },
+    {
+      "name": "Tower_BigSunShroom",
+      "value": -1065173374
+    },
+    {
+      "name": "Tower_cherryShooter",
+      "value": -1031618430
+    },
+    {
+      "name": "Tower_starNut",
+      "value": -998063486
+    },
+    {
+      "name": "Tower_sunmine",
+      "value": -964508542
+    },
+    {
+      "name": "Tower_iceGloom",
+      "value": -930953598
+    },
+    {
+      "name": "Tower_cherryChomper",
+      "value": -897398654
+    },
+    {
+      "name": "Tower_electricOnion",
+      "value": -863843710
+    },
+    {
+      "name": "Tower_peaPuff",
+      "value": -830288766
+    },
+    {
+      "name": "Tower_sunShroom",
+      "value": -796733822
+    },
+    {
+      "name": "Tower_doomFume",
+      "value": -763178878
+    },
+    {
+      "name": "Tower_gravebuster",
+      "value": -729623934
+    },
+    {
+      "name": "Tower_scaredyfume",
+      "value": -696068990
+    },
+    {
+      "name": "Tower_iceblover",
+      "value": -662514046
+    },
+    {
+      "name": "Tower_doomStar",
+      "value": -628959102
+    },
+    {
+      "name": "Tower_waterCan",
+      "value": -595404158
+    },
+    {
+      "name": "Tower_lilyPad",
+      "value": -561849214
+    },
+    {
+      "name": "Tower_squashNut",
+      "value": -528294270
+    },
+    {
+      "name": "Tower_threeMine",
+      "value": 143122562
+    },
+    {
+      "name": "HypnoEmperor",
+      "value": 176621703
+    },
+    {
+      "name": "UltimateGatling",
+      "value": 210176647
+    },
+    {
+      "name": "UltimateTorch",
+      "value": 243731591
+    },
+    {
+      "name": "UltimateChomper",
+      "value": 277286535
+    },
+    {
+      "name": "UltimateFume",
+      "value": 310841479
+    },
+    {
+      "name": "SuperSunNut",
+      "value": 344396423
+    },
+    {
+      "name": "ObsidianSpike",
+      "value": 377951367
+    },
+    {
+      "name": "DoomGatling",
+      "value": 411506311
+    },
+    {
+      "name": "SnowGatlingPuff",
+      "value": 445061255
+    },
+    {
+      "name": "UltimateStar",
+      "value": 478616199
+    },
+    {
+      "name": "UltimateGloom",
+      "value": 512171143
+    },
+    {
+      "name": "UltimatePumpkin",
+      "value": 545726087
+    },
+    {
+      "name": "UltimateFly",
+      "value": 579281031
+    },
+    {
+      "name": "UltimateTallNut",
+      "value": 612835975
+    },
+    {
+      "name": "UltimateMelon",
+      "value": 646390919
+    },
+    {
+      "name": "UltimateCannon",
+      "value": 679945863
+    },
+    {
+      "name": "EmeraldUmbrella",
+      "value": 713500807
+    },
+    {
+      "name": "HypnoQueen",
+      "value": 747055751
+    },
+    {
+      "name": "AshThreePeater",
+      "value": 780610695
+    },
+    {
+      "name": "SuperThreePeater",
+      "value": 814165639
+    },
+    {
+      "name": "UltimateBlover",
+      "value": 847720583
+    },
+    {
+      "name": "GarlicUltimateChomper",
+      "value": 881275527
+    },
+    {
+      "name": "CherryUltimatePumpkin",
+      "value": 914830471
+    },
+    {
+      "name": "RedEmeraldUmbrella",
+      "value": 948385415
+    },
+    {
+      "name": "UltimateHypno",
+      "value": 981940359
+    },
+    {
+      "name": "UltimatePotatoNut",
+      "value": 1015495303
+    },
+    {
+      "name": "CattailLour",
+      "value": 1049050247
+    },
+    {
+      "name": "UltimateBigGatling",
+      "value": 1082605191
+    },
+    {
+      "name": "SuperHypnoDoom",
+      "value": 1116160135
+    },
+    {
+      "name": "SunGatlingPuff",
+      "value": 1149715079
+    },
+    {
+      "name": "GatlingDoomScaredy",
+      "value": 1183270023
+    },
+    {
+      "name": "ObsidianWallNut",
+      "value": 1216824967
+    },
+    {
+      "name": "GoldThreeTorch",
+      "value": 1250379911
+    },
+    {
+      "name": "UltimateCactus",
+      "value": 1283934855
+    },
+    {
+      "name": "UltimateCabbage",
+      "value": 1317489799
+    },
+    {
+      "name": "IFVPumpkin",
+      "value": 1351044743
+    },
+    {
+      "name": "SolarPot",
+      "value": 1384599687
+    },
+    {
+      "name": "LaserUmbrella",
+      "value": 1418154631
+    },
+    {
+      "name": "GoldHypnoDoom",
+      "value": 1451709575
+    },
+    {
+      "name": "UltimateGatlingBlover",
+      "value": 1485264519
+    },
+    {
+      "name": "UltimateSpring",
+      "value": 1518819463
+    },
+    {
+      "name": "UltimateKelp",
+      "value": 1552374407
+    },
+    {
+      "name": "IFVIronPuff",
+      "value": 1585929351
+    },
+    {
+      "name": "UltimateCorn",
+      "value": 1619484295
+    },
+    {
+      "name": "UltimateMagnet",
+      "value": 1653039239
+    },
+    {
+      "name": "UltimatePortalNut",
+      "value": 1686594183
+    },
+    {
+      "name": "UltimateBigSniper",
+      "value": 1720149127
+    },
+    {
+      "name": "UltimateSpruce",
+      "value": 1753704071
+    },
+    {
+      "name": "UltimateStarTorch",
+      "value": 1787259015
+    },
+    {
+      "name": "UltimatePlantern",
+      "value": 1820813959
+    },
+    {
+      "name": "SolarLily",
+      "value": 1854368903
+    },
+    {
+      "name": "UltimateBigChomper",
+      "value": 1887923847
+    },
+    {
+      "name": "UltimateMelonPuff",
+      "value": 1921478791
+    },
+    {
+      "name": "UltimateExplodeCannon",
+      "value": 1955033735
+    },
+    {
+      "name": "UltimateSunflower",
+      "value": 1988588679
+    },
+    {
+      "name": "UltimateLunarCabbage",
+      "value": 2022143623
+    },
+    {
+      "name": "DeathChomper",
+      "value": 2055698567
+    },
+    {
+      "name": "UltimateWinterMelon",
+      "value": 2089253511
+    },
+    {
+      "name": "UltimateCattail",
+      "value": 2122808455
+    },
+    {
+      "name": "NuclearDoomCherry",
+      "value": -2138603897
+    },
+    {
+      "name": "UltimateSeaShroom",
+      "value": -2105048953
+    },
+    {
+      "name": "IFVBlover",
+      "value": -2071494009
+    },
+    {
+      "name": "FlyingThreePeater",
+      "value": -2037939065
+    },
+    {
+      "name": "UltimateSunNut",
+      "value": -2004384121
+    },
+    {
+      "name": "UltimateMelonCannon",
+      "value": -1970829177
+    },
+    {
+      "name": "NuclearSquash",
+      "value": -1937274233
+    },
+    {
+      "name": "UltimateCabbageCannon",
+      "value": -1903719289
+    },
+    {
+      "name": "UltimateHypnoPumpkin",
+      "value": -1870164345
+    },
+    {
+      "name": "SuperJalaNut",
+      "value": -1836609401
+    },
+    {
+      "name": "UltimateJalaNut",
+      "value": -1803054457
+    },
+    {
+      "name": "SuperCaltrop",
+      "value": -1769499513
+    },
+    {
+      "name": "UltimateDoomGatling",
+      "value": -1735944569
+    },
+    {
+      "name": "UltimateDoomScaredy",
+      "value": -1702389625
+    },
+    {
+      "name": "PinkOnion",
+      "value": -1668834681
+    },
+    {
+      "name": "UltimateSunMagnet",
+      "value": -1635279737
+    },
+    {
+      "name": "IceLaserUmbrella",
+      "value": -1601724793
+    },
+    {
+      "name": "IFVStar",
+      "value": -1568169849
+    },
+    {
+      "name": "UltimateJalapeno",
+      "value": -1534614905
+    },
+    {
+      "name": "SuperCaltropPot",
+      "value": -1501059961
+    },
+    {
+      "name": "BambooDragon",
+      "value": -1467505017
+    },
+    {
+      "name": "UltimateBamboo",
+      "value": -1433950073
+    },
+    {
+      "name": "UltimateIceDoom",
+      "value": -1400395129
+    },
+    {
+      "name": "GoldThreePlantern",
+      "value": -1366840185
+    },
+    {
+      "name": "DeathMine",
+      "value": -1333285241
+    },
+    {
+      "name": "UltimateLanternSplit",
+      "value": -1299730297
+    },
+    {
+      "name": "UltimateHelmetGatling",
+      "value": -1266175353
+    },
+    {
+      "name": "UltimatePortalSniper",
+      "value": -1232620409
+    },
+    {
+      "name": "UltimateSnowGatlingPuff",
+      "value": -1199065465
+    },
+    {
+      "name": "UltimateSunGatlingPuff",
+      "value": -1165510521
+    },
+    {
+      "name": "UltimateGarlicSplit",
+      "value": -1131955577
+    },
+    {
+      "name": "UltimateJalaPuff",
+      "value": -1098400633
+    },
+    {
+      "name": "UltimateCornFume",
+      "value": -1064845689
+    },
+    {
+      "name": "UltimateIceShroom",
+      "value": -1031290745
+    },
+    {
+      "name": "HypnoCattailGirl",
+      "value": -997735801
+    },
+    {
+      "name": "HypnoCattailGirl_land",
+      "value": -964180857
+    },
+    {
+      "name": "UltimateIceShroom2",
+      "value": -930625913
+    },
+    {
+      "name": "UltimateFireSeaShroom",
+      "value": -897070969
+    },
+    {
+      "name": "UltimateHugeNut",
+      "value": -863516025
+    },
+    {
+      "name": "SuperHurricaneBlover",
+      "value": -829961081
+    },
+    {
+      "name": "SuperThreePeater_sp",
+      "value": -796406137
+    },
+    {
+      "name": "PeaSunFlower",
+      "value": -762851193
+    },
+    {
+      "name": "Cherryshooter",
+      "value": -729296249
+    },
+    {
+      "name": "SunBomb",
+      "value": -695741305
+    },
+    {
+      "name": "CherryNut",
+      "value": -662186361
+    },
+    {
+      "name": "PeaNut",
+      "value": -628631417
+    },
+    {
+      "name": "SuperCherryShooter",
+      "value": -595076473
+    },
+    {
+      "name": "SunNut",
+      "value": -561521529
+    },
+    {
+      "name": "PeaMine",
+      "value": -527966585
+    },
+    {
+      "name": "DoubleCherry",
+      "value": -494411641
+    },
+    {
+      "name": "SunMine",
+      "value": -460856697
+    },
+    {
+      "name": "PotatoNut",
+      "value": -427301753
+    },
+    {
+      "name": "PeaChomper",
+      "value": -393746809
+    },
+    {
+      "name": "NutChomper",
+      "value": -360191865
+    },
+    {
+      "name": "SuperChomper",
+      "value": -326636921
+    },
+    {
+      "name": "SunChomper",
+      "value": -293081977
+    },
+    {
+      "name": "PotatoChomper",
+      "value": -259527033
+    },
+    {
+      "name": "CherryChomper",
+      "value": -225972089
+    },
+    {
+      "name": "CherryGatling",
+      "value": -192417145
+    },
+    {
+      "name": "PeaPuff",
+      "value": -158862201
+    },
+    {
+      "name": "DoublePuff",
+      "value": -125307257
+    },
+    {
+      "name": "IronPea",
+      "value": -91752313
+    },
+    {
+      "name": "PuffNut",
+      "value": -58197369
+    },
+    {
+      "name": "HypnoPuff",
+      "value": -24642425
+    },
+    {
+      "name": "HypnoFume",
+      "value": 8978055
+    },
+    {
+      "name": "ScaredyHypno",
+      "value": 42467464
+    },
+    {
+      "name": "ScaredFume",
+      "value": 76022408
+    },
+    {
+      "name": "SuperHypno",
+      "value": 109577352
+    },
+    {
+      "name": "TallNut",
+      "value": 143132296
+    },
+    {
+      "name": "TallNutFootball",
+      "value": 176687240
+    },
+    {
+      "name": "IronNut",
+      "value": 210242184
+    },
+    {
+      "name": "DoubleShooter",
+      "value": 243797128
+    },
+    {
+      "name": "SunShroom",
+      "value": 277352072
+    },
+    {
+      "name": "GatlingPea",
+      "value": 310907016
+    },
+    {
+      "name": "TwinFlower",
+      "value": 344461960
+    },
+    {
+      "name": "SnowPeaShooter",
+      "value": 378016904
+    },
+    {
+      "name": "IcePuff",
+      "value": 411571848
+    },
+    {
+      "name": "SmallIceShroom",
+      "value": 445126792
+    },
+    {
+      "name": "IceFumeShroom",
+      "value": 478681736
+    },
+    {
+      "name": "IceScaredyShroom",
+      "value": 512236680
+    },
+    {
+      "name": "TallIceNut",
+      "value": 545791624
+    },
+    {
+      "name": "IceDoom",
+      "value": 579346568
+    },
+    {
+      "name": "IceHypno",
+      "value": 612901512
+    },
+    {
+      "name": "ScaredyDoom",
+      "value": 646456456
+    },
+    {
+      "name": "DoomFume",
+      "value": 680011400
+    },
+    {
+      "name": "PuffDoom",
+      "value": 713566344
+    },
+    {
+      "name": "HypnoDoom",
+      "value": 747121288
+    },
+    {
+      "name": "SuperFume",
+      "value": 780676232
+    },
+    {
+      "name": "ThreeSquash",
+      "value": 814231176
+    },
+    {
+      "name": "CaltropNut",
+      "value": 847786120
+    },
+    {
+      "name": "Jalakelp",
+      "value": 881341064
+    },
+    {
+      "name": "Squashkelp",
+      "value": 914896008
+    },
+    {
+      "name": "Threekelp",
+      "value": 948450952
+    },
+    {
+      "name": "SuperTorch",
+      "value": 982005896
+    },
+    {
+      "name": "JalaTorch",
+      "value": 1015560840
+    },
+    {
+      "name": "JalaSquash",
+      "value": 1049115784
+    },
+    {
+      "name": "ThreeTorch",
+      "value": 1082670728
+    },
+    {
+      "name": "KelpTorch",
+      "value": 1116225672
+    },
+    {
+      "name": "FireSquash",
+      "value": 1149780616
+    },
+    {
+      "name": "DarkThreePeater",
+      "value": 1183335560
+    },
+    {
+      "name": "SquashTorch",
+      "value": 1216890504
+    },
+    {
+      "name": "SpikeRock",
+      "value": 1250445448
+    },
+    {
+      "name": "TorchSpike",
+      "value": 1284000392
+    },
+    {
+      "name": "JalaCaltrop",
+      "value": 1317555336
+    },
+    {
+      "name": "SquashSpike",
+      "value": 1351110280
+    },
+    {
+      "name": "ThreeSpike",
+      "value": 1384665224
+    },
+    {
+      "name": "GatlingPuff",
+      "value": 1418220168
+    },
+    {
+      "name": "SuperKelp",
+      "value": 1451775112
+    },
+    {
+      "name": "CattailPlant",
+      "value": 1485330056
+    },
+    {
+      "name": "IceCattail",
+      "value": 1518885000
+    },
+    {
+      "name": "FireCattail",
+      "value": 1552439944
+    },
+    {
+      "name": "GloomShroom",
+      "value": 1585994888
+    },
+    {
+      "name": "FireGloom",
+      "value": 1619549832
+    },
+    {
+      "name": "IceGloom",
+      "value": 1653104776
+    },
+    {
+      "name": "TallFireNut",
+      "value": 1686659720
+    },
+    {
+      "name": "IceSpikeRock",
+      "value": 1720214664
+    },
+    {
+      "name": "FireSpikeRock",
+      "value": 1753769608
+    },
+    {
+      "name": "SeaCactus",
+      "value": 1787324552
+    },
+    {
+      "name": "SeaSunShroom",
+      "value": 1820879496
+    },
+    {
+      "name": "SeaLantern",
+      "value": 1854434440
+    },
+    {
+      "name": "LanternCactus",
+      "value": 1887989384
+    },
+    {
+      "name": "LanternBlover",
+      "value": 1921544328
+    },
+    {
+      "name": "LanternStar",
+      "value": 1955099272
+    },
+    {
+      "name": "CactusBlover",
+      "value": 1988654216
+    },
+    {
+      "name": "SeaStarfruit",
+      "value": 2022209160
+    },
+    {
+      "name": "StarBlover",
+      "value": 2055764104
+    },
+    {
+      "name": "CacstusStar",
+      "value": 2089319048
+    },
+    {
+      "name": "SeaBlover",
+      "value": 2122873992
+    },
+    {
+      "name": "LanternPumpkin",
+      "value": -2138538360
+    },
+    {
+      "name": "CactusPumpkin",
+      "value": -2104983416
+    },
+    {
+      "name": "StarPumpkin",
+      "value": -2071428472
+    },
+    {
+      "name": "SplitPea",
+      "value": -2037873528
+    },
+    {
+      "name": "BlowerPumpkin",
+      "value": -2004318584
+    },
+    {
+      "name": "MagnetPumpkin",
+      "value": -1970763640
+    },
+    {
+      "name": "MagnetStar",
+      "value": -1937208696
+    },
+    {
+      "name": "JackboxStar",
+      "value": -1903653752
+    },
+    {
+      "name": "PickaxeStar",
+      "value": -1870098808
+    },
+    {
+      "name": "IronStar",
+      "value": -1836543864
+    },
+    {
+      "name": "IronPumpkin",
+      "value": -1802988920
+    },
+    {
+      "name": "JackboxPumpkin",
+      "value": -1769433976
+    },
+    {
+      "name": "PickaxePumpkin",
+      "value": -1735879032
+    },
+    {
+      "name": "LanternMagnet",
+      "value": -1702324088
+    },
+    {
+      "name": "SeaMagnet",
+      "value": -1668769144
+    },
+    {
+      "name": "MagnetBlover",
+      "value": -1635214200
+    },
+    {
+      "name": "MagnetCactus",
+      "value": -1601659256
+    },
+    {
+      "name": "SuperStar",
+      "value": -1568104312
+    },
+    {
+      "name": "DoubleSnow",
+      "value": -1534549368
+    },
+    {
+      "name": "SnowGatling",
+      "value": -1500994424
+    },
+    {
+      "name": "SnowSplit",
+      "value": -1467439480
+    },
+    {
+      "name": "CherrySplit",
+      "value": -1433884536
+    },
+    {
+      "name": "SniperPea",
+      "value": -1400329592
+    },
+    {
+      "name": "SuperPumpkin",
+      "value": -1366774648
+    },
+    {
+      "name": "SunCabbage",
+      "value": -1333219704
+    },
+    {
+      "name": "CabbagePot",
+      "value": -1299664760
+    },
+    {
+      "name": "CornCabbage",
+      "value": -1266109816
+    },
+    {
+      "name": "CornPot",
+      "value": -1232554872
+    },
+    {
+      "name": "CornUmbrella",
+      "value": -1198999928
+    },
+    {
+      "name": "WinterMelon",
+      "value": -1165444984
+    },
+    {
+      "name": "GarlicCorn",
+      "value": -1131890040
+    },
+    {
+      "name": "GarlicCabbage",
+      "value": -1098335096
+    },
+    {
+      "name": "GarlicMelon",
+      "value": -1064780152
+    },
+    {
+      "name": "CobCannon",
+      "value": -1031225208
+    },
+    {
+      "name": "CornMelon",
+      "value": -997670264
+    },
+    {
+      "name": "FireCannon",
+      "value": -964115320
+    },
+    {
+      "name": "IceCannon",
+      "value": -930560376
+    },
+    {
+      "name": "CabbageMelon",
+      "value": -897005432
+    },
+    {
+      "name": "MelonPot",
+      "value": -863450488
+    },
+    {
+      "name": "SuperMelon",
+      "value": -829895544
+    },
+    {
+      "name": "GarlicUmbrella",
+      "value": -796340600
+    },
+    {
+      "name": "CabbageUmbrella",
+      "value": -762785656
+    },
+    {
+      "name": "MachineNut",
+      "value": -729230712
+    },
+    {
+      "name": "GarlicPot",
+      "value": -695675768
+    },
+    {
+      "name": "MelonUmbrella",
+      "value": -662120824
+    },
+    {
+      "name": "MelonCannon",
+      "value": -628565880
+    },
+    {
+      "name": "UmbrellaPot",
+      "value": -595010936
+    },
+    {
+      "name": "SilverCabbage",
+      "value": -561455992
+    },
+    {
+      "name": "GoldCabbage",
+      "value": -527901048
+    },
+    {
+      "name": "SilverPot",
+      "value": -494346104
+    },
+    {
+      "name": "GoldPot",
+      "value": -460791160
+    },
+    {
+      "name": "SilverCorn",
+      "value": -427236216
+    },
+    {
+      "name": "GoldCorn",
+      "value": -393681272
+    },
+    {
+      "name": "TwinMarigold",
+      "value": -360126328
+    },
+    {
+      "name": "SilverMelon",
+      "value": -326571384
+    },
+    {
+      "name": "GoldMelon",
+      "value": -293016440
+    },
+    {
+      "name": "SilverUmbrella",
+      "value": -259461496
+    },
+    {
+      "name": "GoldUmbrella",
+      "value": -225906552
+    },
+    {
+      "name": "SilverGarlic",
+      "value": -192351608
+    },
+    {
+      "name": "GoldGarlic",
+      "value": -158796664
+    },
+    {
+      "name": "HypnoNut",
+      "value": -125241720
+    },
+    {
+      "name": "SuperUmbrella",
+      "value": -91686776
+    },
+    {
+      "name": "FireMelon",
+      "value": -58131832
+    },
+    {
+      "name": "GoldMagnet",
+      "value": -24576888
+    },
+    {
+      "name": "SuperMachineNut",
+      "value": 9043592
+    },
+    {
+      "name": "IronPuff",
+      "value": 42533001
+    },
+    {
+      "name": "SplitPuff",
+      "value": 76087945
+    },
+    {
+      "name": "SunMagnet",
+      "value": 109642889
+    },
+    {
+      "name": "FireCaltrop",
+      "value": 143197833
+    },
+    {
+      "name": "Firekelp",
+      "value": 176752777
+    },
+    {
+      "name": "HypnoMagnet",
+      "value": 210307721
+    },
+    {
+      "name": "MagnetFume",
+      "value": 243862665
+    },
+    {
+      "name": "IronFume",
+      "value": 277417609
+    },
+    {
+      "name": "HelmetFume",
+      "value": 310972553
+    },
+    {
+      "name": "BigGatling",
+      "value": 344527497
+    },
+    {
+      "name": "CherryMine",
+      "value": 378082441
+    },
+    {
+      "name": "JalaMine",
+      "value": 411637385
+    },
+    {
+      "name": "CherryPumpkin",
+      "value": 445192329
+    },
+    {
+      "name": "SuperSnowGatling",
+      "value": 478747273
+    },
+    {
+      "name": "CherryMagnet",
+      "value": 512302217
+    },
+    {
+      "name": "FireSniper",
+      "value": 545857161
+    },
+    {
+      "name": "SuperGatling",
+      "value": 579412105
+    },
+    {
+      "name": "BigPumpkin",
+      "value": 612967049
+    },
+    {
+      "name": "PotatoPuff",
+      "value": 646521993
+    },
+    {
+      "name": "ScaredyPotato",
+      "value": 680076937
+    },
+    {
+      "name": "GarlicFume",
+      "value": 713631881
+    },
+    {
+      "name": "ObsidianJalapeno",
+      "value": 747186825
+    },
+    {
+      "name": "BigChomper",
+      "value": 780741769
+    },
+    {
+      "name": "BigSeaShroom",
+      "value": 814296713
+    },
+    {
+      "name": "HypnoBlover",
+      "value": 847851657
+    },
+    {
+      "name": "Twinshulk",
+      "value": 881406601
+    },
+    {
+      "name": "CherryTorch",
+      "value": 914961545
+    },
+    {
+      "name": "CherryJalapeno",
+      "value": 948516489
+    },
+    {
+      "name": "IceCaltrop",
+      "value": 982071433
+    },
+    {
+      "name": "GarlicBlover",
+      "value": 1015626377
+    },
+    {
+      "name": "IceTorch",
+      "value": 1049181321
+    },
+    {
+      "name": "StarPuff",
+      "value": 1082736265
+    },
+    {
+      "name": "SunPot",
+      "value": 1116291209
+    },
+    {
+      "name": "LanternUmbrella",
+      "value": 1149846153
+    },
+    {
+      "name": "CactusUmbrella",
+      "value": 1183401097
+    },
+    {
+      "name": "SilverSunflower",
+      "value": 1216956041
+    },
+    {
+      "name": "GoldSunflower",
+      "value": 1250510985
+    },
+    {
+      "name": "IceNut",
+      "value": 1284065929
+    },
+    {
+      "name": "PotatoPumpkin",
+      "value": 1317620873
+    },
+    {
+      "name": "DoomCactus",
+      "value": 1351175817
+    },
+    {
+      "name": "DoomChomper",
+      "value": 1384730761
+    },
+    {
+      "name": "FireFume",
+      "value": 1418285705
+    },
+    {
+      "name": "DoomPeashooter",
+      "value": 1451840649
+    },
+    {
+      "name": "LanternPot",
+      "value": 1485395593
+    },
+    {
+      "name": "MelonFume",
+      "value": 1518950537
+    },
+    {
+      "name": "StarTorch",
+      "value": 1552505481
+    },
+    {
+      "name": "JalaStar",
+      "value": 1586060425
+    },
+    {
+      "name": "DoomTorch",
+      "value": 1619615369
+    },
+    {
+      "name": "ScaredyPumpkin",
+      "value": 1653170313
+    },
+    {
+      "name": "ScaredyStar",
+      "value": 1686725257
+    },
+    {
+      "name": "SquashPumpkin",
+      "value": 1720280201
+    },
+    {
+      "name": "CornPuff",
+      "value": 1753835145
+    },
+    {
+      "name": "BloverUmbrella",
+      "value": 1787390089
+    },
+    {
+      "name": "HypnoPumpkin",
+      "value": 1820945033
+    },
+    {
+      "name": "NutUmbrella",
+      "value": 1854499977
+    },
+    {
+      "name": "CherryUmbrella",
+      "value": 1888054921
+    },
+    {
+      "name": "PortalPea",
+      "value": 1921609865
+    },
+    {
+      "name": "MagnetCorn",
+      "value": 1955164809
+    },
+    {
+      "name": "PortalCorn",
+      "value": 1988719753
+    },
+    {
+      "name": "IronCorn",
+      "value": 2022274697
+    },
+    {
+      "name": "IceCherry",
+      "value": 2055829641
+    },
+    {
+      "name": "MagnetDoom",
+      "value": 2089384585
+    },
+    {
+      "name": "PortalDoom",
+      "value": 2122939529
+    },
+    {
+      "name": "PortalNut",
+      "value": -2138472823
+    },
+    {
+      "name": "PeaBlover",
+      "value": -2104917879
+    },
+    {
+      "name": "SpruceShulk",
+      "value": -2071362935
+    },
+    {
+      "name": "WaterShulk",
+      "value": -2037807991
+    },
+    {
+      "name": "WaterSpruce",
+      "value": -2004253047
+    },
+    {
+      "name": "SuperSpruce",
+      "value": -1970698103
+    },
+    {
+      "name": "LotusSpruce",
+      "value": -1937143159
+    },
+    {
+      "name": "ShulkLotus",
+      "value": -1903588215
+    },
+    {
+      "name": "SpruceFurnace",
+      "value": -1870033271
+    },
+    {
+      "name": "ShulkFurnace",
+      "value": -1836478327
+    },
+    {
+      "name": "IceFurnace",
+      "value": -1802923383
+    },
+    {
+      "name": "WaterFurnace",
+      "value": -1769368439
+    },
+    {
+      "name": "LotusAloes",
+      "value": -1735813495
+    },
+    {
+      "name": "IceSquash",
+      "value": -1702258551
+    },
+    {
+      "name": "HypnoSquash",
+      "value": -1668703607
+    },
+    {
+      "name": "HypnoGarlic",
+      "value": -1635148663
+    },
+    {
+      "name": "HypnoMine",
+      "value": -1601593719
+    },
+    {
+      "name": "KelpMine_land",
+      "value": -1568038775
+    },
+    {
+      "name": "KelpMine_water",
+      "value": -1534483831
+    },
+    {
+      "name": "SuperFurnace",
+      "value": -1500928887
+    },
+    {
+      "name": "FireNut",
+      "value": -1467373943
+    },
+    {
+      "name": "DoomNut",
+      "value": -1433818999
+    },
+    {
+      "name": "CaltropKelp_water",
+      "value": -1400264055
+    },
+    {
+      "name": "CaltropKelp_land",
+      "value": -1366709111
+    },
+    {
+      "name": "BucketDoom",
+      "value": -1333154167
+    },
+    {
+      "name": "ThreeMine",
+      "value": -1299599223
+    },
+    {
+      "name": "LanternChomper",
+      "value": -1266044279
+    },
+    {
+      "name": "JackboxDoom",
+      "value": -1232489335
+    },
+    {
+      "name": "CherryPot",
+      "value": -1198934391
+    },
+    {
+      "name": "CherryBlover",
+      "value": -1165379447
+    },
+    {
+      "name": "BigSunShroom",
+      "value": -1131824503
+    },
+    {
+      "name": "ScaredSun",
+      "value": -1098269559
+    },
+    {
+      "name": "SpruceBallista",
+      "value": -1064714615
+    },
+    {
+      "name": "DoomSunflower",
+      "value": -1031159671
+    },
+    {
+      "name": "DoomSeed",
+      "value": -997604727
+    },
+    {
+      "name": "SquashNut",
+      "value": -964049783
+    },
+    {
+      "name": "SilverDoom",
+      "value": -930494839
+    },
+    {
+      "name": "GoldDoom",
+      "value": -896939895
+    },
+    {
+      "name": "IronSquash",
+      "value": -863384951
+    },
+    {
+      "name": "WaterBallista",
+      "value": -829830007
+    },
+    {
+      "name": "NutBlover",
+      "value": -796275063
+    },
+    {
+      "name": "CactusNut",
+      "value": -762720119
+    },
+    {
+      "name": "StarNut",
+      "value": -729165175
+    },
+    {
+      "name": "LotusBamboo",
+      "value": -695610231
+    },
+    {
+      "name": "WaterBamboo",
+      "value": -662055287
+    },
+    {
+      "name": "BambooSpruce",
+      "value": -628500343
+    },
+    {
+      "name": "MelonNut",
+      "value": -594945399
+    },
+    {
+      "name": "CabbageNut",
+      "value": -561390455
+    },
+    {
+      "name": "CornNut",
+      "value": -527835511
+    },
+    {
+      "name": "ShulkBamboo",
+      "value": -494280567
+    },
+    {
+      "name": "BambooFurnace",
+      "value": -460725623
+    },
+    {
+      "name": "HugeWallNut",
+      "value": -427170679
+    },
+    {
+      "name": "HypnoPeashooter",
+      "value": -393615735
+    },
+    {
+      "name": "HypnoRepeater",
+      "value": -360060791
+    },
+    {
+      "name": "HypnoSplit",
+      "value": -326505847
+    },
+    {
+      "name": "HypnoGatling",
+      "value": -292950903
+    },
+    {
+      "name": "SuperThreeGatling",
+      "value": -259395959
+    },
+    {
+      "name": "DoomSniper",
+      "value": -225841015
+    },
+    {
+      "name": "ScaredyBlover",
+      "value": -192286071
+    },
+    {
+      "name": "CherryScaredy",
+      "value": -158731127
+    },
+    {
+      "name": "DoomBlover",
+      "value": -125176183
+    },
+    {
+      "name": "IceBlover",
+      "value": -91621239
+    },
+    {
+      "name": "DoomStar",
+      "value": -58066295
+    },
+    {
+      "name": "GarlicNut",
+      "value": -24511351
+    },
+    {
+      "name": "MagnetNut",
+      "value": 9109129
+    },
+    {
+      "name": "MelonPuff",
+      "value": 42598538
+    },
+    {
+      "name": "CabbagePuff",
+      "value": 76153482
+    },
+    {
+      "name": "NutTorch",
+      "value": 109708426
+    },
+    {
+      "name": "TorchFireNut",
+      "value": 143263370
+    },
+    {
+      "name": "SilverNut",
+      "value": 176818314
+    },
+    {
+      "name": "GoldNut",
+      "value": 210373258
+    },
+    {
+      "name": "HypnoMelon",
+      "value": 243928202
+    },
+    {
+      "name": "IcePot",
+      "value": 277483146
+    },
+    {
+      "name": "TorchPumpkin",
+      "value": 311038090
+    },
+    {
+      "name": "TorchFirePumpkin",
+      "value": 344593034
+    },
+    {
+      "name": "SniperPuff",
+      "value": 378147978
+    },
+    {
+      "name": "SeaFume",
+      "value": 411702922
+    },
+    {
+      "name": "SuperHypnoGatling",
+      "value": 445257866
+    },
+    {
+      "name": "SeaNut",
+      "value": 478812810
+    },
+    {
+      "name": "SeaScaredyshroom",
+      "value": 512367754
+    },
+    {
+      "name": "ThreeNut",
+      "value": 545922698
+    },
+    {
+      "name": "TreasureMine",
+      "value": 579477642
+    },
+    {
+      "name": "IceSeashroom",
+      "value": 613032586
+    },
+    {
+      "name": "PeaFume",
+      "value": 646587530
+    },
+    {
+      "name": "NutPumpkin",
+      "value": 680142474
+    },
+    {
+      "name": "BigGloom",
+      "value": 713697418
+    },
+    {
+      "name": "SmallUmbrella",
+      "value": 747252362
+    },
+    {
+      "name": "PuffSeaShroom",
+      "value": 780807306
+    },
+    {
+      "name": "DoomSeaShroom",
+      "value": 814362250
+    },
+    {
+      "name": "TorchSunflower",
+      "value": 847917194
+    },
+    {
+      "name": "SeaHypno",
+      "value": 881472138
+    },
+    {
+      "name": "HelmetGatling",
+      "value": 915027082
+    },
+    {
+      "name": "SunStar",
+      "value": 948582026
+    },
+    {
+      "name": "SunJalapeno",
+      "value": 982136970
+    },
+    {
+      "name": "LanternNut",
+      "value": 1015691914
+    },
+    {
+      "name": "ScaredyNut",
+      "value": 1049246858
+    },
+    {
+      "name": "NutPot",
+      "value": 1082801802
+    },
+    {
+      "name": "NutFume",
+      "value": 1116356746
+    },
+    {
+      "name": "KelpNut",
+      "value": 1149911690
+    },
+    {
+      "name": "MagnetMelon",
+      "value": 1183466634
+    },
+    {
+      "name": "IronMelon",
+      "value": 1217021578
+    },
+    {
+      "name": "PortalMelon",
+      "value": 1250576522
+    },
+    {
+      "name": "DoomJalapeno",
+      "value": 1284131466
+    },
+    {
+      "name": "PeaPumpkin",
+      "value": 1317686410
+    },
+    {
+      "name": "JalaPeashooter",
+      "value": 1351241354
+    },
+    {
+      "name": "JalaDoubleshooter",
+      "value": 1384796298
+    },
+    {
+      "name": "JalaSplit",
+      "value": 1418351242
+    },
+    {
+      "name": "JalaGatling",
+      "value": 1451906186
+    },
+    {
+      "name": "GarlicPumpkin",
+      "value": 1485461130
+    },
+    {
+      "name": "SunPumpkin",
+      "value": 1519016074
+    },
+    {
+      "name": "SunIceShroom",
+      "value": 1552571018
+    },
+    {
+      "name": "SunHypno",
+      "value": 1586125962
+    },
+    {
+      "name": "ChomperPumpkin",
+      "value": 1619680906
+    },
+    {
+      "name": "GarlicThreePeater",
+      "value": 1653235850
+    },
+    {
+      "name": "GarlicSniper",
+      "value": 1686790794
+    },
+    {
+      "name": "CherryThreePeater",
+      "value": 1720345738
+    },
+    {
+      "name": "SuperCherryGatling",
+      "value": 1753900682
+    },
+    {
+      "name": "DoomCherry",
+      "value": 1787455626
+    },
+    {
+      "name": "CherryHypno",
+      "value": 1821010570
+    },
+    {
+      "name": "SeaPumpkin",
+      "value": 1854565514
+    },
+    {
+      "name": "HypnoChomper",
+      "value": 1888120458
+    },
+    {
+      "name": "HypnoJalapeno",
+      "value": 1921675402
+    },
+    {
+      "name": "CornCaltrop",
+      "value": 1955230346
+    },
+    {
+      "name": "IcePlantern",
+      "value": 1988785290
+    },
+    {
+      "name": "SeaMine_land",
+      "value": 2022340234
+    },
+    {
+      "name": "SeaMine_water",
+      "value": 2055895178
+    },
+    {
+      "name": "DoomPlantern",
+      "value": 2089450122
+    },
+    {
+      "name": "CabbageCannon",
+      "value": 2123005066
+    },
+    {
+      "name": "SquashMelon",
+      "value": -2138407286
+    },
+    {
+      "name": "CherrySquash",
+      "value": -2104852342
+    },
+    {
+      "name": "DoomSquash",
+      "value": -2071297398
+    },
+    {
+      "name": "CornFume",
+      "value": -2037742454
+    },
+    {
+      "name": "AllPeater",
+      "value": -2004187510
+    },
+    {
+      "name": "SunBlover",
+      "value": -1970632566
+    },
+    {
+      "name": "PuffPumpkin",
+      "value": -1937077622
+    },
+    {
+      "name": "FumePumpkin",
+      "value": -1903522678
+    },
+    {
+      "name": "SunSquash",
+      "value": -1869967734
+    },
+    {
+      "name": "MelonPumpkin",
+      "value": -1836412790
+    },
+    {
+      "name": "PotatoSquashBody",
+      "value": -1802857846
+    },
+    {
+      "name": "PotatoSquash",
+      "value": -1769302902
+    },
+    {
+      "name": "DoomGarlic",
+      "value": -1735747958
+    },
+    {
+      "name": "StarFume",
+      "value": -1702193014
+    },
+    {
+      "name": "ScaredyPot",
+      "value": -1668638070
+    },
+    {
+      "name": "LanternFume",
+      "value": -1635083126
+    },
+    {
+      "name": "CabbageBlover",
+      "value": -1601528182
+    },
+    {
+      "name": "CornBlover",
+      "value": -1567973238
+    },
+    {
+      "name": "MelonBlover",
+      "value": -1534418294
+    },
+    {
+      "name": "PotatoFume",
+      "value": -1500863350
+    },
+    {
+      "name": "SquashCorn",
+      "value": -1467308406
+    },
+    {
+      "name": "PotatoDoom",
+      "value": -1433753462
+    },
+    {
+      "name": "StarHypno",
+      "value": -1400198518
+    },
+    {
+      "name": "PeaSquash",
+      "value": -1366643574
+    },
+    {
+      "name": "SilverIceShroom",
+      "value": -1333088630
+    },
+    {
+      "name": "GoldIceShroom",
+      "value": -1299533686
+    },
+    {
+      "name": "CabbageFume",
+      "value": -1265978742
+    },
+    {
+      "name": "PuffSquash",
+      "value": -1232423798
+    },
+    {
+      "name": "DoomPumpkin",
+      "value": -1198868854
+    },
+    {
+      "name": "CaltropPot",
+      "value": -1165313910
+    },
+    {
+      "name": "LanternPea",
+      "value": -1131758966
+    },
+    {
+      "name": "SquashBlover",
+      "value": -1098204022
+    },
+    {
+      "name": "IceCabbage",
+      "value": -1064649078
+    },
+    {
+      "name": "IceCorn",
+      "value": -1031094134
+    },
+    {
+      "name": "KelpPuff",
+      "value": -997539190
+    },
+    {
+      "name": "CabbageSquash",
+      "value": -963984246
+    },
+    {
+      "name": "ThreePlantern",
+      "value": -930429302
+    },
+    {
+      "name": "HypnoPot",
+      "value": -896874358
+    },
+    {
+      "name": "LanternRepeater",
+      "value": -863319414
+    },
+    {
+      "name": "LanternSplit",
+      "value": -829764470
+    },
+    {
+      "name": "LanternGatling",
+      "value": -796209526
+    },
+    {
+      "name": "PuffJalapeno",
+      "value": -762654582
+    },
+    {
+      "name": "GarlicPea",
+      "value": -729099638
+    },
+    {
+      "name": "GarlicRepeater",
+      "value": -695544694
+    },
+    {
+      "name": "GarlicSplit",
+      "value": -661989750
+    },
+    {
+      "name": "GarlicGatling",
+      "value": -628434806
+    },
+    {
+      "name": "TorchFume",
+      "value": -594879862
+    },
+    {
+      "name": "ChomperSquash",
+      "value": -561324918
+    },
+    {
+      "name": "GarlicTorch",
+      "value": -527769974
+    },
+    {
+      "name": "SeaSquash",
+      "value": -494215030
+    },
+    {
+      "name": "CactusFume",
+      "value": -460660086
+    },
+    {
+      "name": "HypnoTorch",
+      "value": -427105142
+    },
+    {
+      "name": "KelpFume",
+      "value": -393550198
+    },
+    {
+      "name": "SpreadFume",
+      "value": -359995254
+    },
+    {
+      "name": "SpreadScaredyShroom",
+      "value": -326440310
+    },
+    {
+      "name": "FireCabbage",
+      "value": -292885366
+    },
+    {
+      "name": "DoomCabbage",
+      "value": -259330422
+    },
+    {
+      "name": "JalaCorn",
+      "value": -225775478
+    },
+    {
+      "name": "IceMine",
+      "value": -192220534
+    },
+    {
+      "name": "ThornsBamboo",
+      "value": -158665590
+    },
+    {
+      "name": "ThornsLotus",
+      "value": -125110646
+    },
+    {
+      "name": "PeaPot",
+      "value": -91555702
+    },
+    {
+      "name": "SniperPot",
+      "value": -58000758
+    },
+    {
+      "name": "ThornsSpruce",
+      "value": -24445814
+    },
+    {
+      "name": "SuperGatlingPumpkin",
+      "value": 9174666
+    },
+    {
+      "name": "DoomMelon",
+      "value": 42664075
+    },
+    {
+      "name": "ThronsAloes",
+      "value": 76219019
+    },
+    {
+      "name": "Pumpiner",
+      "value": 109773963
+    },
+    {
+      "name": "DoomCorn",
+      "value": 143328907
+    },
+    {
+      "name": "StarPea",
+      "value": 176883851
+    },
+    {
+      "name": "JalaPumpkin",
+      "value": 210438795
+    },
+    {
+      "name": "DoomKelp",
+      "value": 243993739
+    },
+    {
+      "name": "CactusCaltrop",
+      "value": 277548683
+    },
+    {
+      "name": "ThornsShulk",
+      "value": 311103627
+    },
+    {
+      "name": "CabbageCaltrop",
+      "value": 344658571
+    },
+    {
+      "name": "MelonCaltrop",
+      "value": 378213515
+    },
+    {
+      "name": "SunCaltrop",
+      "value": 411768459
+    },
+    {
+      "name": "HurricaneBlover",
+      "value": 445323403
+    },
+    {
+      "name": "TorchMine",
+      "value": 478878347
+    },
+    {
+      "name": "FireMine",
+      "value": 512433291
+    },
+    {
+      "name": "SuperNutShooter",
+      "value": 545988235
+    },
+    {
+      "name": "SniperChomper",
+      "value": 579543179
+    },
+    {
+      "name": "PeaScaredy",
+      "value": 613098123
+    },
+    {
+      "name": "BloverMine",
+      "value": 646653067
+    },
+    {
+      "name": "IceCactus",
+      "value": 680208011
+    },
+    {
+      "name": "CherryFume",
+      "value": 713762955
+    },
+    {
+      "name": "StarSniper",
+      "value": 747317899
+    },
+    {
+      "name": "TorchSeaShroom",
+      "value": 780872843
+    },
+    {
+      "name": "FireSeaShroom",
+      "value": 814427787
+    },
+    {
+      "name": "SuperGatlingPeaMine",
+      "value": 847982731
+    },
+    {
+      "name": "ThreeMelon",
+      "value": 881537675
+    },
+    {
+      "name": "ThreeCorn",
+      "value": 915092619
+    },
+    {
+      "name": "ThreePumpkin",
+      "value": 948647563
+    },
+    {
+      "name": "IcePumpkin",
+      "value": 982202507
+    },
+    {
+      "name": "BloverPot",
+      "value": 1015757451
+    },
+    {
+      "name": "CaltropFume",
+      "value": 1049312395
+    },
+    {
+      "name": "ThreeCabbage",
+      "value": 1082867339
+    },
+    {
+      "name": "DoomThreePeater",
+      "value": 1116422283
+    },
+    {
+      "name": "StarSquash",
+      "value": 1149977227
+    },
+    {
+      "name": "ThreePot",
+      "value": 1183532171
+    },
+    {
+      "name": "MagicSnowPea",
+      "value": 1217087115
+    },
+    {
+      "name": "EnderPumpkin",
+      "value": 1250642059
+    },
+    {
+      "name": "SuperGatlingFume",
+      "value": 1284197003
+    },
+    {
+      "name": "CoinShroom",
+      "value": 1317751947
+    },
+    {
+      "name": "BigCoinShroom",
+      "value": 1351306891
+    },
+    {
+      "name": "SniperScaredy",
+      "value": 1384861835
+    },
+    {
+      "name": "SilverHypnoShroom",
+      "value": 1418416779
+    },
+    {
+      "name": "GoldHypnoShroom",
+      "value": 1451971723
+    },
+    {
+      "name": "CherryPuff",
+      "value": 1485526667
+    },
+    {
+      "name": "ChomperScaredy",
+      "value": 1519081611
+    },
+    {
+      "name": "UmbrellaFume",
+      "value": 1552636555
+    },
+    {
+      "name": "DoomPot",
+      "value": 1586191499
+    },
+    {
+      "name": "DoomUmbrella",
+      "value": 1619746443
+    },
+    {
+      "name": "SeaChomper",
+      "value": 1653301387
+    },
+    {
+      "name": "IceStar",
+      "value": 1686856331
+    },
+    {
+      "name": "FumeChomper",
+      "value": 1720411275
+    },
+    {
+      "name": "PuffChomper",
+      "value": 1753966219
+    },
+    {
+      "name": "SeaPot",
+      "value": 1787521163
+    },
+    {
+      "name": "GarlicStar",
+      "value": 1821076107
+    },
+    {
+      "name": "IceChomper",
+      "value": 1854631051
+    },
+    {
+      "name": "CactusSquash",
+      "value": 1888185995
+    },
+    {
+      "name": "CaltropPumpkin",
+      "value": 1921740939
+    },
+    {
+      "name": "TumbleSword",
+      "value": 1955295883
+    },
+    {
+      "name": "TumbleShield",
+      "value": 1988850827
+    },
+    {
+      "name": "SwordShieldshroom",
+      "value": 2022405771
+    },
+    {
+      "name": "TumbleWater",
+      "value": 2055960715
+    },
+    {
+      "name": "WaterSwordshroom",
+      "value": 2089515659
+    },
+    {
+      "name": "WaterShieldshroom",
+      "value": 2123070603
+    },
+    {
+      "name": "SuperGatlingBlover",
+      "value": -2138341749
+    },
+    {
+      "name": "ThreeFume",
+      "value": -2104786805
+    },
+    {
+      "name": "SniperLily",
+      "value": -2071231861
+    },
+    {
+      "name": "JalaPot",
+      "value": -2037676917
+    },
+    {
+      "name": "TumbleLichen",
+      "value": -2004121973
+    },
+    {
+      "name": "SwordLichen",
+      "value": -1970567029
+    },
+    {
+      "name": "ShieldLichen",
+      "value": -1937012085
+    },
+    {
+      "name": "SniperCattail",
+      "value": -1903457141
+    },
+    {
+      "name": "WaterLichen",
+      "value": -1869902197
+    },
+    {
+      "name": "ThornsFurnace",
+      "value": -1836347253
+    },
+    {
+      "name": "TumbleFurnace",
+      "value": -1802792309
+    },
+    {
+      "name": "SwordFurnace",
+      "value": -1769237365
+    },
+    {
+      "name": "ShieldFurnace",
+      "value": -1735682421
+    },
+    {
+      "name": "SuperGatlingGloom",
+      "value": -1702127477
+    },
+    {
+      "name": "IceThreePeater",
+      "value": -1668572533
+    },
+    {
+      "name": "ChomperBlover",
+      "value": -1635017589
+    },
+    {
+      "name": "BigSpikeRock",
+      "value": -1601462645
+    },
+    {
+      "name": "CactusPuff",
+      "value": -1567907701
+    },
+    {
+      "name": "MagnetCabbage",
+      "value": -1534352757
+    },
+    {
+      "name": "IronCabbage",
+      "value": -1500797813
+    },
+    {
+      "name": "PortalCabbage",
+      "value": -1467242869
+    },
+    {
+      "name": "FloatingFumeShroom",
+      "value": -1433687925
+    },
+    {
+      "name": "FumePot",
+      "value": -1400132981
+    },
+    {
+      "name": "MagnetSquash",
+      "value": -1366578037
+    },
+    {
+      "name": "UmbrellaSquash",
+      "value": -1333023093
+    },
+    {
+      "name": "PeaMelon",
+      "value": -1299468149
+    },
+    {
+      "name": "ThreeScaredy",
+      "value": -1265913205
+    },
+    {
+      "name": "FumeSquash",
+      "value": -1232358261
+    },
+    {
+      "name": "PeaCabbage",
+      "value": -1198803317
+    },
+    {
+      "name": "MelonScaredy",
+      "value": -1165248373
+    },
+    {
+      "name": "GarlicSquash",
+      "value": -1131693429
+    },
+    {
+      "name": "SilverSquash",
+      "value": -1098138485
+    },
+    {
+      "name": "GoldSquash",
+      "value": -1064583541
+    },
+    {
+      "name": "HypnoCaltrop",
+      "value": -1031028597
+    },
+    {
+      "name": "SquashPot",
+      "value": -997473653
+    },
+    {
+      "name": "DoomCaltrop",
+      "value": -963918709
+    },
+    {
+      "name": "CaltropUmbrella",
+      "value": -930363765
+    },
+    {
+      "name": "SilverCaltrop",
+      "value": -896808821
+    },
+    {
+      "name": "GoldCaltrop",
+      "value": -863253877
+    },
+    {
+      "name": "SunThreePeater",
+      "value": -829698933
+    },
+    {
+      "name": "ThreeMagnetshroom",
+      "value": -796143989
+    },
+    {
+      "name": "ThreePuff",
+      "value": -762589045
+    },
+    {
+      "name": "SilverThreePeater",
+      "value": -729034101
+    },
+    {
+      "name": "GoldThreePeater",
+      "value": -695479157
+    },
+    {
+      "name": "ThreeHypnoShroom",
+      "value": -661924213
+    },
+    {
+      "name": "StarThreePeater",
+      "value": -628369269
+    },
+    {
+      "name": "AirThreePeater",
+      "value": -594814325
+    },
+    {
+      "name": "ThreeChomper",
+      "value": -561259381
+    },
+    {
+      "name": "ThreeSeaShroom",
+      "value": -527704437
+    },
+    {
+      "name": "LanternSquash",
+      "value": 1889001611
+    },
+    {
+      "name": "Ulti_cherryGatling",
+      "value": 1486581911
+    },
+    {
+      "name": "Curse_Peashooter",
+      "value": 1520130203
+    },
+    {
+      "name": "Curse_Sunflower",
+      "value": 1553685147
+    },
+    {
+      "name": "Curse_Pumpkin",
+      "value": 1084185755
+    },
+    {
+      "name": "Legion",
+      "value": 1117733023
+    },
+    {
+      "name": "SnowBird",
+      "value": 279397023
+    },
+    {
+      "name": "FlyingThreePeater_sp",
+      "value": 312938663
+    },
+    {
+      "name": "MagicSnowPea2",
+      "value": 346493607
+    },
+    {
+      "name": "EndPumpiner",
+      "value": 380048551
+    },
+    {
+      "name": "UltimatePresentKelp",
+      "value": 413603495
+    },
+    {
+      "name": "UltimateFurnace",
+      "value": 447158439
+    },
+    {
+      "name": "DragonPot",
+      "value": 480713383
+    },
+    {
+      "name": "SuperHypnoDoom_sp",
+      "value": 514268327
+    },
+    {
+      "name": "GoldHypnoDoom_sp",
+      "value": 547823271
+    },
+    {
+      "name": "MagnetSquashNut",
+      "value": 581378215
+    },
+    {
+      "name": "BigDoomNut",
+      "value": 614933159
+    },
+    {
+      "name": "LongDoomCaltrop",
+      "value": 33563815
+    }
+  ],
+  "ZombieType": [
+    {
+      "name": "Nothing",
+      "value": 67239937
+    },
+    {
+      "name": "NormalZombie",
+      "value": 100925952
+    },
+    {
+      "name": "FlagZombie",
+      "value": 134611970
+    },
+    {
+      "name": "ConeZombie",
+      "value": 168297988
+    },
+    {
+      "name": "PolevaulterZombie",
+      "value": 201984006
+    },
+    {
+      "name": "BucketZombie",
+      "value": 235670024
+    },
+    {
+      "name": "PaperZombie",
+      "value": 269356042
+    },
+    {
+      "name": "DancePolZombie",
+      "value": 303042060
+    },
+    {
+      "name": "DancePolZombie2",
+      "value": 336728078
+    },
+    {
+      "name": "DoorZombie",
+      "value": 370414096
+    },
+    {
+      "name": "FootballZombie",
+      "value": 404100114
+    },
+    {
+      "name": "JacksonZombie",
+      "value": 437786132
+    },
+    {
+      "name": "ZombieDuck",
+      "value": 471472150
+    },
+    {
+      "name": "ConeZombieDuck",
+      "value": 505158168
+    },
+    {
+      "name": "BucketZombieDuck",
+      "value": 538844186
+    },
+    {
+      "name": "SubmarineZombie",
+      "value": 572530204
+    },
+    {
+      "name": "ElitePaperZombie",
+      "value": 606216222
+    },
+    {
+      "name": "DriverZombie",
+      "value": 639902240
+    },
+    {
+      "name": "SnorkleZombie",
+      "value": 673588258
+    },
+    {
+      "name": "SuperDriver",
+      "value": 707274276
+    },
+    {
+      "name": "Dolphinrider",
+      "value": 740960294
+    },
+    {
+      "name": "DrownZombie",
+      "value": 774646312
+    },
+    {
+      "name": "DollDiamond",
+      "value": 808332330
+    },
+    {
+      "name": "DollGold",
+      "value": 842018348
+    },
+    {
+      "name": "DollSilver",
+      "value": 875704366
+    },
+    {
+      "name": "JackboxZombie",
+      "value": 909390384
+    },
+    {
+      "name": "BalloonZombie",
+      "value": 943076402
+    },
+    {
+      "name": "KirovZombie",
+      "value": 976762420
+    },
+    {
+      "name": "SnowDolphinrider",
+      "value": 1010448438
+    },
+    {
+      "name": "MinerZombie",
+      "value": 1044134456
+    },
+    {
+      "name": "IronBalloonZombie",
+      "value": 1077820474
+    },
+    {
+      "name": "SuperJackboxZombie",
+      "value": 1111506492
+    },
+    {
+      "name": "CatapultZombie",
+      "value": 1145192510
+    },
+    {
+      "name": "PogoZombie",
+      "value": 1178878528
+    },
+    {
+      "name": "LadderZombie",
+      "value": 1212564546
+    },
+    {
+      "name": "SuperPogoZombie",
+      "value": 1246250564
+    },
+    {
+      "name": "Gargantuar",
+      "value": 1279936582
+    },
+    {
+      "name": "RedGargantuar",
+      "value": 1313622600
+    },
+    {
+      "name": "ImpZombie",
+      "value": 1347308618
+    },
+    {
+      "name": "IronGargantuar",
+      "value": 1380994636
+    },
+    {
+      "name": "IronRedGargantuar",
+      "value": 1414680654
+    },
+    {
+      "name": "MachineNutZombie",
+      "value": 1448366672
+    },
+    {
+      "name": "SilverZombie",
+      "value": 1482052690
+    },
+    {
+      "name": "GoldZombie",
+      "value": 1515738708
+    },
+    {
+      "name": "SuperGargantuar",
+      "value": 1549424726
+    },
+    {
+      "name": "ZombieBoss",
+      "value": 1583110744
+    },
+    {
+      "name": "BungiZombie",
+      "value": 1616796762
+    },
+    {
+      "name": "ZombieBoss2",
+      "value": 1650482780
+    },
+    {
+      "name": "SnowZombie",
+      "value": 1684168798
+    },
+    {
+      "name": "NewYearZombie",
+      "value": 1717854816
+    },
+    {
+      "name": "SnowGunZombie",
+      "value": 1751540834
+    },
+    {
+      "name": "SnowShieldZombie",
+      "value": 1785226852
+    },
+    {
+      "name": "SnowDrownZombie",
+      "value": 1818912870
+    },
+    {
+      "name": "ProtalZombie",
+      "value": 1852598888
+    },
+    {
+      "name": "LevatationZombie",
+      "value": 1886284906
+    },
+    {
+      "name": "TrainingDummy",
+      "value": 1919970924
+    },
+    {
+      "name": "SnowConeZombie",
+      "value": 1953656942
+    },
+    {
+      "name": "SnowMonsterZombie",
+      "value": 1987342960
+    },
+    {
+      "name": "SuperSnowMonsterZombie",
+      "value": 2021028978
+    },
+    {
+      "name": "PickaxeZombie",
+      "value": 2054714996
+    },
+    {
+      "name": "DolphinPaper",
+      "value": 2088401014
+    },
+    {
+      "name": "ProjectileZombie",
+      "value": 2122087032
+    },
+    {
+      "name": "FootballDolphin",
+      "value": -2139194246
+    },
+    {
+      "name": "MiniSnowMonster",
+      "value": -2139062660
+    },
+    {
+      "name": "GoldBungiZombie",
+      "value": -2139062146
+    },
+    {
+      "name": "SandJackson",
+      "value": -2105507712
+    },
+    {
+      "name": "StoneDancer",
+      "value": -2071952768
+    },
+    {
+      "name": "FlagFootball",
+      "value": -2038397824
+    },
+    {
+      "name": "MiniSandMonster",
+      "value": -2004842880
+    },
+    {
+      "name": "ChickenImp",
+      "value": -1971287936
+    },
+    {
+      "name": "HorseZombie",
+      "value": -1937732992
+    },
+    {
+      "name": "SuperHorse",
+      "value": -1904178048
+    },
+    {
+      "name": "BoatImp",
+      "value": -1870623104
+    },
+    {
+      "name": "SuperLadderZombie",
+      "value": -1837068160
+    },
+    {
+      "name": "EndoFlameZombie",
+      "value": -1803513216
+    },
+    {
+      "name": "HypnoJalapenoZombie",
+      "value": -1769958272
+    },
+    {
+      "name": "HypnoJalapenoPickaxeZombie",
+      "value": -1736403328
+    },
+    {
+      "name": "DrownGargantuar",
+      "value": -1702848384
+    },
+    {
+      "name": "SuperPolevaulter",
+      "value": -1669293440
+    },
+    {
+      "name": "WhiteFootball",
+      "value": -1635738496
+    },
+    {
+      "name": "YellowFootball",
+      "value": -1602183552
+    },
+    {
+      "name": "PortalPolevaulter",
+      "value": -1568628608
+    },
+    {
+      "name": "CoachPaper",
+      "value": -1535073664
+    },
+    {
+      "name": "BucketPaper",
+      "value": -1501518720
+    },
+    {
+      "name": "PenguinZombie",
+      "value": -1467963776
+    },
+    {
+      "name": "SnowNormalZombie",
+      "value": -1434408832
+    },
+    {
+      "name": "SnowBucketZombie",
+      "value": -1400853888
+    },
+    {
+      "name": "SuperPenguinZombie",
+      "value": -1367298944
+    },
+    {
+      "name": "IronConeZombie",
+      "value": -1333744000
+    },
+    {
+      "name": "ElephantZombie",
+      "value": -1300189056
+    },
+    {
+      "name": "ZombieLoonNut",
+      "value": -1266634112
+    },
+    {
+      "name": "RedZombieLoonNut",
+      "value": -1233079168
+    },
+    {
+      "name": "PolFootballZombie",
+      "value": -1199524224
+    },
+    {
+      "name": "LostMachine",
+      "value": -1165969280
+    },
+    {
+      "name": "LostMachineII",
+      "value": -1132414336
+    },
+    {
+      "name": "LostMachineIII",
+      "value": -1098859392
+    },
+    {
+      "name": "LostPenguin",
+      "value": -1065304448
+    },
+    {
+      "name": "LostSnowMonster",
+      "value": -1031749504
+    },
+    {
+      "name": "SnowCrab",
+      "value": -998194560
+    },
+    {
+      "name": "SnowBirdZombie",
+      "value": -964639616
+    },
+    {
+      "name": "LostMachineIV",
+      "value": -931084672
+    },
+    {
+      "name": "PeaShooterZombie",
+      "value": -897529728
+    },
+    {
+      "name": "CherryShooterZombie",
+      "value": -863974784
+    },
+    {
+      "name": "SuperCherryShooterZombie",
+      "value": -830419840
+    },
+    {
+      "name": "WallNutZombie",
+      "value": -796864896
+    },
+    {
+      "name": "CherryPaperZombie",
+      "value": -763309952
+    },
+    {
+      "name": "RandomZombie",
+      "value": -729755008
+    },
+    {
+      "name": "BucketNutZombie",
+      "value": -696200064
+    },
+    {
+      "name": "CherryNutZombie",
+      "value": -662645120
+    },
+    {
+      "name": "IronPeaZombie",
+      "value": -629090176
+    },
+    {
+      "name": "TallNutFootballZombie",
+      "value": -595535232
+    },
+    {
+      "name": "RandomPlusZombie",
+      "value": -561980288
+    },
+    {
+      "name": "TallIceNutZombie",
+      "value": -528425344
+    },
+    {
+      "name": "CherryCatapultZombie",
+      "value": -494870400
+    },
+    {
+      "name": "DolphinPeaZombie",
+      "value": -461315456
+    },
+    {
+      "name": "IronPeaDoorZombie",
+      "value": -427760512
+    },
+    {
+      "name": "SquashZombie",
+      "value": -394205568
+    },
+    {
+      "name": "JalaSquashZombie",
+      "value": -360650624
+    },
+    {
+      "name": "JalapenoZombie",
+      "value": -327095680
+    },
+    {
+      "name": "GatlingFootballZombie",
+      "value": -293540736
+    },
+    {
+      "name": "IronBalloonZombie2",
+      "value": -259985792
+    },
+    {
+      "name": "DoomZombie",
+      "value": -226430848
+    },
+    {
+      "name": "RandomGargantuar",
+      "value": -192875904
+    },
+    {
+      "name": "BlueGargantuar",
+      "value": -159320960
+    },
+    {
+      "name": "GreenGargantuar",
+      "value": -125766016
+    },
+    {
+      "name": "YellowGargantuar",
+      "value": -92211072
+    },
+    {
+      "name": "Zombie9527",
+      "value": -58656128
+    },
+    {
+      "name": "TallFireNutZombie",
+      "value": -25101184
+    },
+    {
+      "name": "ObsidianTallNutZombie",
+      "value": 8519296
+    },
+    {
+      "name": "SunNutZombie",
+      "value": 42008705
+    },
+    {
+      "name": "SuperSunNutZombie",
+      "value": 75563649
+    },
+    {
+      "name": "GatlingPeaZombie",
+      "value": 109118593
+    },
+    {
+      "name": "SnowGatlingPeaZombie",
+      "value": 142673537
+    },
+    {
+      "name": "BedRockSnowZombie",
+      "value": 176228481
+    },
+    {
+      "name": "SqualourZombie",
+      "value": 209783425
+    },
+    {
+      "name": "TallNutFootballDolphin",
+      "value": 243338369
+    },
+    {
+      "name": "UltimateChomperZombie",
+      "value": 276893313
+    },
+    {
+      "name": "BucketPolevaulterZombie",
+      "value": -1870589823
+    },
+    {
+      "name": "SuperSubmarine",
+      "value": -1837002623
+    },
+    {
+      "name": "JacksonDriver",
+      "value": -1803447679
+    },
+    {
+      "name": "FootballDrown",
+      "value": -1769892735
+    },
+    {
+      "name": "CherryPaperZ95",
+      "value": -1736337791
+    },
+    {
+      "name": "BlackFootball",
+      "value": -1702782847
+    },
+    {
+      "name": "SuperKirov",
+      "value": -1669227903
+    },
+    {
+      "name": "SuperBombThrower",
+      "value": -1635672959
+    },
+    {
+      "name": "QuickJacksonZombie",
+      "value": -1602118015
+    },
+    {
+      "name": "QingZombie",
+      "value": -1568563071
+    },
+    {
+      "name": "JackboxJumpZombie",
+      "value": -1535008127
+    },
+    {
+      "name": "SuperMachineNutZombie",
+      "value": -1501453183
+    },
+    {
+      "name": "LandSubmarine",
+      "value": -1467898239
+    },
+    {
+      "name": "UltimateGargantuar",
+      "value": -1434343295
+    },
+    {
+      "name": "ObsidianImpZombie",
+      "value": -1400788351
+    },
+    {
+      "name": "DolphinGatlingZombie",
+      "value": -1367233407
+    },
+    {
+      "name": "DiamondRandomZombie",
+      "value": -1333678463
+    },
+    {
+      "name": "DrownpultZombie",
+      "value": -1300123519
+    },
+    {
+      "name": "SuperDancePolZombie",
+      "value": -1266568575
+    },
+    {
+      "name": "UltimateFootballDrown",
+      "value": -1233013631
+    },
+    {
+      "name": "UltimateMachineNutZombie",
+      "value": -1199458687
+    },
+    {
+      "name": "UltimateFootballZombie",
+      "value": -1165903743
+    },
+    {
+      "name": "UltimateKirovZombie",
+      "value": -1132348799
+    },
+    {
+      "name": "UltimateJacksonDriver",
+      "value": -1098793855
+    },
+    {
+      "name": "UltimatePaperZombie",
+      "value": -1065238911
+    },
+    {
+      "name": "UltimateJackboxZombie",
+      "value": -1031683967
+    },
+    {
+      "name": "GatlingBlackFootball",
+      "value": -998129023
+    },
+    {
+      "name": "LegionZombie",
+      "value": -964574079
+    },
+    {
+      "name": "IceClawZombie",
+      "value": -931019135
+    },
+    {
+      "name": "UltimateSnowZombie",
+      "value": -897464191
+    },
+    {
+      "name": "UltimateHorse",
+      "value": -863909247
+    },
+    {
+      "name": "UltimateHorse2",
+      "value": -830354303
+    },
+    {
+      "name": "HorseBoss",
+      "value": -796799359
+    },
+    {
+      "name": "SummonedHorse",
+      "value": -763244415
+    },
+    {
+      "name": "ArmedGargantuar",
+      "value": -729689471
+    },
+    {
+      "name": "UltimateImpKing",
+      "value": -696134527
+    },
+    {
+      "name": "ImpKing",
+      "value": -662579583
+    },
+    {
+      "name": "SuperLevatation",
+      "value": -629024639
+    },
+    {
+      "name": "CherrySubmarine",
+      "value": -595469695
+    },
+    {
+      "name": "SnowMonsterRider",
+      "value": -561914751
+    },
+    {
+      "name": "WaterJackboxJumpZombie",
+      "value": -528359807
+    },
+    {
+      "name": "UltiWaterGargantuar",
+      "value": -494804863
+    },
+    {
+      "name": "UltimateGoldGargantuar",
+      "value": -461249919
+    },
+    {
+      "name": "DoomPaper",
+      "value": -427694975
+    },
+    {
+      "name": "UltimateLegionZombie",
+      "value": -394140031
+    },
+    {
+      "name": "UltimateSwordZombie",
+      "value": -360585087
+    },
+    {
+      "name": "MachineLevatation",
+      "value": -327030143
+    },
+    {
+      "name": "LegionSniperZombie",
+      "value": -293475199
+    },
+    {
+      "name": "VoodooDollZombie",
+      "value": -259920255
+    },
+    {
+      "name": "ObsidianClawZombie",
+      "value": -226365311
+    },
+    {
+      "name": "UltimateDolphin",
+      "value": -192810367
+    },
+    {
+      "name": "PortalBalloonZombie",
+      "value": -159255423
+    },
+    {
+      "name": "BlackHorse",
+      "value": -125700479
+    },
+    {
+      "name": "SuperBlackHorse",
+      "value": -92145535
+    },
+    {
+      "name": "BlackJackboxZombie",
+      "value": -58590591
+    },
+    {
+      "name": "BlackElephantZombie",
+      "value": -25035647
+    },
+    {
+      "name": "BlackTrainZombie",
+      "value": 8584833
+    },
+    {
+      "name": "BlackFlagFootball",
+      "value": 42074242
+    },
+    {
+      "name": "SuperBlackFootball",
+      "value": 75629186
+    },
+    {
+      "name": "ArmoredImpZombie",
+      "value": 109184130
+    },
+    {
+      "name": "UltimateEndoflameZombie",
+      "value": 142739074
+    },
+    {
+      "name": "FootballBoss",
+      "value": 176294018
+    },
+    {
+      "name": "JacksonDriverBoss",
+      "value": 209848962
+    },
+    {
+      "name": "SnowFootballDrown",
+      "value": 1484917890
+    },
+    {
+      "name": "GatlingPaper_a",
+      "value": 1518491778
+    },
+    {
+      "name": "GatlingPaper_b",
+      "value": 1552046722
+    },
+    {
+      "name": "GatlingPaper_c",
+      "value": 1585601666
+    },
+    {
+      "name": "BlackFootball_a",
+      "value": 1619156610
+    },
+    {
+      "name": "BlackFootball_b",
+      "value": 1652711554
+    },
+    {
+      "name": "BlackFootball_c",
+      "value": 1686266498
+    },
+    {
+      "name": "BlackFootball_c2",
+      "value": 1719821442
+    },
+    {
+      "name": "Jackson_a",
+      "value": 1753376386
+    },
+    {
+      "name": "Jackson_b",
+      "value": 1786931330
+    },
+    {
+      "name": "Jackson_c",
+      "value": 1820486274
+    },
+    {
+      "name": "Submarine_a",
+      "value": 1854041218
+    },
+    {
+      "name": "Submarine_b",
+      "value": 1887596162
+    },
+    {
+      "name": "Submarine_b2",
+      "value": 1921151106
+    },
+    {
+      "name": "Submarine_c",
+      "value": 1954706050
+    },
+    {
+      "name": "Submarine_c2",
+      "value": 1988260994
+    },
+    {
+      "name": "Drown_a",
+      "value": 2021815938
+    },
+    {
+      "name": "Drown_b",
+      "value": 2055370882
+    },
+    {
+      "name": "Drown_c",
+      "value": 2088925826
+    },
+    {
+      "name": "Pickaxe_a",
+      "value": 2122480770
+    },
+    {
+      "name": "Pickaxe_b",
+      "value": -2138931582
+    },
+    {
+      "name": "Pickaxe_c",
+      "value": -2105376638
+    },
+    {
+      "name": "Driver_a",
+      "value": -2071821694
+    },
+    {
+      "name": "Driver_b",
+      "value": -2038266750
+    },
+    {
+      "name": "Driver_c",
+      "value": -2004711806
+    },
+    {
+      "name": "Jackbox_a",
+      "value": -1971156862
+    },
+    {
+      "name": "Jackbox_b",
+      "value": -1937601918
+    },
+    {
+      "name": "Jackbox_c",
+      "value": -1904046974
+    },
+    {
+      "name": "Kirov_a",
+      "value": -1870492030
+    },
+    {
+      "name": "Kirov_b",
+      "value": -1836937086
+    },
+    {
+      "name": "Kirov_c",
+      "value": -1803382142
+    },
+    {
+      "name": "EternalZombie_a",
+      "value": -1769827198
+    },
+    {
+      "name": "EternalZombie_b",
+      "value": -1736272254
+    },
+    {
+      "name": "EternalZombie_c",
+      "value": -1702717310
+    },
+    {
+      "name": "Drownpult_a",
+      "value": -1669162366
+    },
+    {
+      "name": "Drownpult_b",
+      "value": -1635607422
+    },
+    {
+      "name": "Drownpult_c",
+      "value": -1602052478
+    },
+    {
+      "name": "ElephantZombie_a",
+      "value": -1568497534
+    },
+    {
+      "name": "ElephantZombie_b",
+      "value": -1534942590
+    },
+    {
+      "name": "ElephantZombie_c",
+      "value": -1501387646
+    },
+    {
+      "name": "UltimateFootballDrownBoss",
+      "value": -1467832702
+    },
+    {
+      "name": "JacksonDriver_bossSummoned",
+      "value": 545499266
+    },
+    {
+      "name": "DolphinGargantuar",
+      "value": 579018883
+    },
+    {
+      "name": "GargantuarDolphin",
+      "value": 74371
+    }
+  ],
+  "BulletType": [
+    {
+      "name": "Bullet_pea",
+      "value": 100925952
+    },
+    {
+      "name": "Bullet_cherry",
+      "value": 134611970
+    },
+    {
+      "name": "Bullet_nut",
+      "value": 168297988
+    },
+    {
+      "name": "Bullet_superCherry",
+      "value": 201984006
+    },
+    {
+      "name": "Bullet_zombieBlock",
+      "value": 235670024
+    },
+    {
+      "name": "Bullet_zombieBlock2",
+      "value": 269356042
+    },
+    {
+      "name": "Bullet_zombieBlock3",
+      "value": 303042060
+    },
+    {
+      "name": "Bullet_potato",
+      "value": 336728078
+    },
+    {
+      "name": "Bullet_smallSun",
+      "value": 370414096
+    },
+    {
+      "name": "Bullet_puff",
+      "value": 404100114
+    },
+    {
+      "name": "Bullet_puffPea",
+      "value": 437786132
+    },
+    {
+      "name": "Bullet_ironPea",
+      "value": 471472150
+    },
+    {
+      "name": "Bullet_threeSpike",
+      "value": 505158168
+    },
+    {
+      "name": "Bullet_puffRandomColor",
+      "value": 538844186
+    },
+    {
+      "name": "Bullet_puffLove",
+      "value": 572530204
+    },
+    {
+      "name": "Bullet_snowPea",
+      "value": 606216222
+    },
+    {
+      "name": "Bullet_snowPuffPea",
+      "value": 673456672
+    },
+    {
+      "name": "Bullet_iceSpark",
+      "value": 707273762
+    },
+    {
+      "name": "Bullet_smallIceSpark",
+      "value": 740960292
+    },
+    {
+      "name": "Bullet_magicTrack",
+      "value": 774646312
+    },
+    {
+      "name": "Bullet_snowPuff",
+      "value": 808332330
+    },
+    {
+      "name": "Bullet_blackPuff",
+      "value": 842018348
+    },
+    {
+      "name": "Bullet_doom",
+      "value": 875704366
+    },
+    {
+      "name": "Bullet_iceDoom",
+      "value": 909390384
+    },
+    {
+      "name": "Bullet_firePea_yellow",
+      "value": 943076402
+    },
+    {
+      "name": "Bullet_firePea_orange",
+      "value": 976762420
+    },
+    {
+      "name": "Bullet_firePea_red",
+      "value": 1010448438
+    },
+    {
+      "name": "Bullet_squash",
+      "value": 1077688888
+    },
+    {
+      "name": "Bullet_kelp",
+      "value": 1111505978
+    },
+    {
+      "name": "Bullet_fireKelp",
+      "value": 1145192508
+    },
+    {
+      "name": "Bullet_squashKelp",
+      "value": 1178878528
+    },
+    {
+      "name": "Bullet_normalTrack",
+      "value": 1212564546
+    },
+    {
+      "name": "Bullet_iceTrack",
+      "value": 1246250564
+    },
+    {
+      "name": "Bullet_fireTrack",
+      "value": 1279936582
+    },
+    {
+      "name": "Bullet_cherrySquash",
+      "value": 1313622600
+    },
+    {
+      "name": "Bullet_cactus",
+      "value": 1347308618
+    },
+    {
+      "name": "Bullet_lanternCactus_glow",
+      "value": 1380994636
+    },
+    {
+      "name": "Bullet_star",
+      "value": 1414680654
+    },
+    {
+      "name": "Bullet_lanternStar",
+      "value": 1448366672
+    },
+    {
+      "name": "Bullet_seaStar",
+      "value": 1482052690
+    },
+    {
+      "name": "Bullet_cactusStar",
+      "value": 1515738708
+    },
+    {
+      "name": "Bullet_jackboxStar",
+      "value": 1549424726
+    },
+    {
+      "name": "Bullet_pickaxeStar",
+      "value": 1583110744
+    },
+    {
+      "name": "Bullet_magnetStar",
+      "value": 1616796762
+    },
+    {
+      "name": "Bullet_ironStar",
+      "value": 1650482780
+    },
+    {
+      "name": "Bullet_magnetCactus",
+      "value": 1684168798
+    },
+    {
+      "name": "Bullet_superStar",
+      "value": 1717854816
+    },
+    {
+      "name": "Bullet_ultimateStar",
+      "value": 1751540834
+    },
+    {
+      "name": "Bullet_firePea_small",
+      "value": 1785226852
+    },
+    {
+      "name": "Bullet_sword",
+      "value": 1818912870
+    },
+    {
+      "name": "Bullet_cabbage",
+      "value": 1852598888
+    },
+    {
+      "name": "Bullet_sunCabbage",
+      "value": 1886284906
+    },
+    {
+      "name": "Bullet_kernal",
+      "value": 1919970924
+    },
+    {
+      "name": "Bullet_butter",
+      "value": 1953656942
+    },
+    {
+      "name": "Bullet_bigKernal",
+      "value": 1987342960
+    },
+    {
+      "name": "Bullet_bigButter",
+      "value": 2021028978
+    },
+    {
+      "name": "Bullet_basketball",
+      "value": 2054714996
+    },
+    {
+      "name": "Bullet_melon",
+      "value": 2088401014
+    },
+    {
+      "name": "Bullet_winterMelon",
+      "value": 2122087032
+    },
+    {
+      "name": "Bullet_garlicKernal",
+      "value": -2139194246
+    },
+    {
+      "name": "Bullet_garlicButter",
+      "value": -2139062660
+    },
+    {
+      "name": "Bullet_garlicCabbage",
+      "value": -2139062146
+    },
+    {
+      "name": "Bullet_garlicMelon",
+      "value": -2105507712
+    },
+    {
+      "name": "Bullet_cannon",
+      "value": -2071952768
+    },
+    {
+      "name": "Bullet_cornMelon",
+      "value": -2038397824
+    },
+    {
+      "name": "Bullet_butterMelon",
+      "value": -2004842880
+    },
+    {
+      "name": "Bullet_fireCannon",
+      "value": -1971287936
+    },
+    {
+      "name": "Bullet_iceCannon",
+      "value": -1937732992
+    },
+    {
+      "name": "Bullet_cabbageMelon",
+      "value": -1904178048
+    },
+    {
+      "name": "Bullet_superMelon",
+      "value": -1870623104
+    },
+    {
+      "name": "Bullet_ultimateMelon",
+      "value": -1837068160
+    },
+    {
+      "name": "Bullet_melonCannon",
+      "value": -1803513216
+    },
+    {
+      "name": "Bullet_silverCabbage",
+      "value": -1769958272
+    },
+    {
+      "name": "Bullet_goldCabbage",
+      "value": -1736403328
+    },
+    {
+      "name": "Bullet_silverKernal",
+      "value": -1702848384
+    },
+    {
+      "name": "Bullet_goldKernal",
+      "value": -1669293440
+    },
+    {
+      "name": "Bullet_silverButter",
+      "value": -1635738496
+    },
+    {
+      "name": "Bullet_goldButter",
+      "value": -1602183552
+    },
+    {
+      "name": "Bullet_smallGoldCannon",
+      "value": -1568628608
+    },
+    {
+      "name": "Bullet_silverMelon",
+      "value": -1535073664
+    },
+    {
+      "name": "Bullet_goldMelon",
+      "value": -1501518720
+    },
+    {
+      "name": "Bullet_goldMelonCannon",
+      "value": -1467963776
+    },
+    {
+      "name": "Bullet_ultimateCannon",
+      "value": -1434408832
+    },
+    {
+      "name": "Bullet_ultimateKernal",
+      "value": -1400853888
+    },
+    {
+      "name": "Bullet_fireMelon",
+      "value": -1367298944
+    },
+    {
+      "name": "Bullet_firePea_super",
+      "value": -1300189568
+    },
+    {
+      "name": "Bullet_garlicBomb",
+      "value": -1266634112
+    },
+    {
+      "name": "Bullet_puffIronPea",
+      "value": -1233079168
+    },
+    {
+      "name": "Bullet_lourCactus",
+      "value": -1199524224
+    },
+    {
+      "name": "Bullet_puffPotato",
+      "value": -1165969280
+    },
+    {
+      "name": "Bullet_steelPea",
+      "value": -1132414336
+    },
+    {
+      "name": "Bullet_shulkLeaf",
+      "value": -1098859392
+    },
+    {
+      "name": "Bullet_sunSpike",
+      "value": -1065304448
+    },
+    {
+      "name": "Bullet_endoSun",
+      "value": -1031749504
+    },
+    {
+      "name": "Bullet_extremeSnowPea",
+      "value": -998194560
+    },
+    {
+      "name": "Bullet_silverCoin",
+      "value": -964639616
+    },
+    {
+      "name": "Bullet_goldCoin",
+      "value": -931084672
+    },
+    {
+      "name": "Bullet_ultimateCactus",
+      "value": -897529728
+    },
+    {
+      "name": "Bullet_snowBall",
+      "value": -863974784
+    },
+    {
+      "name": "Bullet_doomCactus",
+      "value": -830419840
+    },
+    {
+      "name": "Bullet_bigMelon",
+      "value": -796864896
+    },
+    {
+      "name": "Bullet_fireStar",
+      "value": -763309952
+    },
+    {
+      "name": "Bullet_fireCherry",
+      "value": -729755008
+    },
+    {
+      "name": "Bullet_lanternCactus_dark",
+      "value": -696200064
+    },
+    {
+      "name": "Bullet_firePea_ultimate",
+      "value": -662645120
+    },
+    {
+      "name": "Bullet_redIronPea",
+      "value": -629090176
+    },
+    {
+      "name": "Bullet_normalSun",
+      "value": -595535232
+    },
+    {
+      "name": "Bullet_firePea_purple",
+      "value": -561980288
+    },
+    {
+      "name": "Bullet_springMelon",
+      "value": -528425344
+    },
+    {
+      "name": "Bullet_smallKernal",
+      "value": -494870400
+    },
+    {
+      "name": "Bullet_smallButter",
+      "value": -461315456
+    },
+    {
+      "name": "Bullet_portalPea",
+      "value": -427760512
+    },
+    {
+      "name": "Bullet_goldSquashKelp",
+      "value": -394205568
+    },
+    {
+      "name": "Bullet_ironPea_air",
+      "value": -360650624
+    },
+    {
+      "name": "Bullet_kernal_magnet",
+      "value": -327095680
+    },
+    {
+      "name": "Bullet_butter_magnet",
+      "value": -293540736
+    },
+    {
+      "name": "Bullet_kernal_portal",
+      "value": -259985792
+    },
+    {
+      "name": "Bullet_butter_portal",
+      "value": -226430848
+    },
+    {
+      "name": "Bullet_kernal_iron",
+      "value": -192875904
+    },
+    {
+      "name": "Bullet_butter_iron",
+      "value": -159320960
+    },
+    {
+      "name": "Bullet_pea_doom",
+      "value": -125766016
+    },
+    {
+      "name": "Bullet_pea_doom_fire",
+      "value": -92211072
+    },
+    {
+      "name": "Bullet_doom_fire",
+      "value": -58656128
+    },
+    {
+      "name": "Bullet_doom_big",
+      "value": -25101184
+    },
+    {
+      "name": "Bullet_spruce",
+      "value": 8519296
+    },
+    {
+      "name": "Bullet_spruceShulk",
+      "value": 42008705
+    },
+    {
+      "name": "Bullet_icePeach",
+      "value": 75563649
+    },
+    {
+      "name": "Bullet_passionFruit",
+      "value": 109118593
+    },
+    {
+      "name": "Bullet_passionFruit2",
+      "value": 142673537
+    },
+    {
+      "name": "Bullet_water",
+      "value": 176228481
+    },
+    {
+      "name": "Bullet_iceBlock",
+      "value": 209783425
+    },
+    {
+      "name": "Bullet_water_big",
+      "value": 243338369
+    },
+    {
+      "name": "Bullet_iceBlock_big",
+      "value": 276893313
+    },
+    {
+      "name": "Bullet_shulkLeaf_water",
+      "value": 310448257
+    },
+    {
+      "name": "Bullet_iceBlock_recover",
+      "value": 344003201
+    },
+    {
+      "name": "Bullet_shulkLeaf_ice",
+      "value": 377558145
+    },
+    {
+      "name": "Bullet_lotusSpruce",
+      "value": 411113089
+    },
+    {
+      "name": "Bullet_kernal_ultimate",
+      "value": 444668033
+    },
+    {
+      "name": "Bullet_BlackHole_gold",
+      "value": 478222977
+    },
+    {
+      "name": "Bullet_shulkLeaf_ultimate",
+      "value": 511777921
+    },
+    {
+      "name": "Bullet_iceSword",
+      "value": 545332865
+    },
+    {
+      "name": "Bullet_fireStar_red",
+      "value": 578887809
+    },
+    {
+      "name": "Bullet_cherryStar",
+      "value": 612442753
+    },
+    {
+      "name": "Bullet_jalaStar",
+      "value": 645997697
+    },
+    {
+      "name": "Bullet_ultimateStar_fire",
+      "value": 679552641
+    },
+    {
+      "name": "Bullet_spruceBallista",
+      "value": 713107585
+    },
+    {
+      "name": "Bullet_waterBallista",
+      "value": 746662529
+    },
+    {
+      "name": "Bullet_waterBallista2",
+      "value": 780217473
+    },
+    {
+      "name": "Bullet_spruce_bamboo",
+      "value": 813772417
+    },
+    {
+      "name": "Bullet_doom_throw",
+      "value": 847327361
+    },
+    {
+      "name": "Bullet_hypnoPea",
+      "value": 880882305
+    },
+    {
+      "name": "Bullet_hypnoPea_fire",
+      "value": 914437249
+    },
+    {
+      "name": "Bullet_puff_cherry",
+      "value": 947992193
+    },
+    {
+      "name": "Bullet_melon_small",
+      "value": 981547137
+    },
+    {
+      "name": "Bullet_cabbage_small",
+      "value": 1015102081
+    },
+    {
+      "name": "Bullet_melon_hypno",
+      "value": 1048657025
+    },
+    {
+      "name": "Bullet_ultimatePuff",
+      "value": 1082211969
+    },
+    {
+      "name": "Bullet_corn_ulti",
+      "value": 1115766913
+    },
+    {
+      "name": "Bullet_butter_ulti",
+      "value": 1149321857
+    },
+    {
+      "name": "Bullet_cabbage_ulti",
+      "value": 1182876801
+    },
+    {
+      "name": "Bullet_melon_ulti",
+      "value": 1216431745
+    },
+    {
+      "name": "Bullet_watercan",
+      "value": 1249986689
+    },
+    {
+      "name": "Bullet_ultimateSun",
+      "value": 1283541633
+    },
+    {
+      "name": "Bullet_ultimateExplodeCannon",
+      "value": 1317096577
+    },
+    {
+      "name": "Bullet_cherryJalapeno",
+      "value": 1350651521
+    },
+    {
+      "name": "Bullet_helmetPea",
+      "value": 1384206465
+    },
+    {
+      "name": "Bullet_lunarCabbage",
+      "value": 1417761409
+    },
+    {
+      "name": "Bullet_redLunarCabbage",
+      "value": 1451316353
+    },
+    {
+      "name": "Bullet_puffNut",
+      "value": 1484871297
+    },
+    {
+      "name": "Bullet_melon_magnet",
+      "value": 1518426241
+    },
+    {
+      "name": "Bullet_melon_iron",
+      "value": 1551981185
+    },
+    {
+      "name": "Bullet_melon_portal",
+      "value": 1585536129
+    },
+    {
+      "name": "Bullet_pea_jala",
+      "value": 1619091073
+    },
+    {
+      "name": "Bullet_winterMelon_ultimate",
+      "value": 1652646017
+    },
+    {
+      "name": "Bullet_pea_garlic",
+      "value": 1686200961
+    },
+    {
+      "name": "Bullet_pea_threeCherry",
+      "value": 1719755905
+    },
+    {
+      "name": "Bullet_pea_bombCherry",
+      "value": 1753310849
+    },
+    {
+      "name": "Bullet_ultimateCattail",
+      "value": 1786865793
+    },
+    {
+      "name": "Bullet_nuclear",
+      "value": 1820420737
+    },
+    {
+      "name": "Bullet_seaShroom",
+      "value": 1853975681
+    },
+    {
+      "name": "Bullet_smallIceSpark_skin2",
+      "value": 1887530625
+    },
+    {
+      "name": "Bullet_cannon_sun",
+      "value": 1921085569
+    },
+    {
+      "name": "Bullet_lourCactus1",
+      "value": 1954640513
+    },
+    {
+      "name": "Bullet_squashMelon",
+      "value": 1988195457
+    },
+    {
+      "name": "Bullet_melonCannon2",
+      "value": 2021750401
+    },
+    {
+      "name": "Bullet_cabbage_explode",
+      "value": 2055305345
+    },
+    {
+      "name": "Bullet_ultimateStar_magic",
+      "value": 2088860289
+    },
+    {
+      "name": "Bullet_ultimateStar_fire_magic",
+      "value": 2122415233
+    },
+    {
+      "name": "Bullet_fireStar_magic",
+      "value": -2138997119
+    },
+    {
+      "name": "Bullet_cannon_jalaNut",
+      "value": -2105442175
+    },
+    {
+      "name": "Bullet_starFume",
+      "value": -2071887231
+    },
+    {
+      "name": "Bullet_doom_ulti",
+      "value": -2038332287
+    },
+    {
+      "name": "Bullet_doom_big_ulti",
+      "value": -2004777343
+    },
+    {
+      "name": "Bullet_kernal_squash",
+      "value": -1971222399
+    },
+    {
+      "name": "Bullet_butter_squash",
+      "value": -1937667455
+    },
+    {
+      "name": "Bullet_iceTrack_big",
+      "value": -1904112511
+    },
+    {
+      "name": "Bullet_star_ifv",
+      "value": -1870557567
+    },
+    {
+      "name": "Bullet_cabbage_ice",
+      "value": -1837002623
+    },
+    {
+      "name": "Bullet_kernal_ice",
+      "value": -1803447679
+    },
+    {
+      "name": "Bullet_butter_ice",
+      "value": -1769892735
+    },
+    {
+      "name": "Bullet_squashCabbage",
+      "value": -1736337791
+    },
+    {
+      "name": "Bullet_helmetPea_black",
+      "value": -1702782847
+    },
+    {
+      "name": "Bullet_helmetPea_black_fire",
+      "value": -1669227903
+    },
+    {
+      "name": "Bullet_firePea_garlic",
+      "value": -1635672959
+    },
+    {
+      "name": "Bullet_poisonSpark",
+      "value": -1602118015
+    },
+    {
+      "name": "Bullet_smallIceSpark_sp",
+      "value": -1568563071
+    },
+    {
+      "name": "Bullet_sunSpike_sp",
+      "value": -1535008127
+    },
+    {
+      "name": "Bullet_shadow_poison",
+      "value": -1501453183
+    },
+    {
+      "name": "Bullet_cabbage_fire",
+      "value": -1467898239
+    },
+    {
+      "name": "Bullet_cabbage_ulti2",
+      "value": -1434343295
+    },
+    {
+      "name": "Bullet_melon_ulti2",
+      "value": -1400788351
+    },
+    {
+      "name": "Bullet_butter_ulti2",
+      "value": -1367233407
+    },
+    {
+      "name": "Bullet_corn_ulti2",
+      "value": -1333678463
+    },
+    {
+      "name": "Bullet_ultimatePuff2",
+      "value": -1300123519
+    },
+    {
+      "name": "Bullet_smallIceSpark_sp2",
+      "value": -1266568575
+    },
+    {
+      "name": "Bullet_smallIceSpark2",
+      "value": -1233013631
+    },
+    {
+      "name": "Bullet_cabbage_doom",
+      "value": -1199458687
+    },
+    {
+      "name": "Bullet_kernal_jala",
+      "value": -1165903743
+    },
+    {
+      "name": "Bullet_butter_jala",
+      "value": -1132348799
+    },
+    {
+      "name": "Bullet_springMelon_obsidian",
+      "value": -1098793855
+    },
+    {
+      "name": "Bullet_doomMelon",
+      "value": -1065238911
+    },
+    {
+      "name": "Bullet_snowBall_black",
+      "value": -1031683967
+    },
+    {
+      "name": "Bullet_kernal_doom",
+      "value": -998129023
+    },
+    {
+      "name": "Bullet_butter_doom",
+      "value": -964574079
+    },
+    {
+      "name": "Bullet_pea_star",
+      "value": -931019135
+    },
+    {
+      "name": "Bullet_magicTrack_hypno",
+      "value": -897464191
+    },
+    {
+      "name": "Bullet_ironPea_curse",
+      "value": -863909247
+    },
+    {
+      "name": "Bullet_petKirov",
+      "value": -830354303
+    },
+    {
+      "name": "Bullet_potato_explode",
+      "value": -796799359
+    },
+    {
+      "name": "Bullet_nut_fire",
+      "value": -763244415
+    },
+    {
+      "name": "Bullet_jackbox_black",
+      "value": -729689471
+    },
+    {
+      "name": "Bullet_cactus_ice",
+      "value": -696134527
+    },
+    {
+      "name": "Bullet_squash_doom",
+      "value": -662579583
+    },
+    {
+      "name": "Bullet_squash_bigDoom",
+      "value": -629024639
+    },
+    {
+      "name": "Bullet_squash_doom_ulti",
+      "value": -595469695
+    },
+    {
+      "name": "Bullet_squash_bigDoom_ulti",
+      "value": -561914751
+    },
+    {
+      "name": "Bullet_steelPea_fire",
+      "value": -528359807
+    },
+    {
+      "name": "Bullet_pea_chomper",
+      "value": -494804863
+    },
+    {
+      "name": "Bullet_helmetPea_black_big",
+      "value": -461249919
+    },
+    {
+      "name": "Bullet_cabbage_three",
+      "value": -427694975
+    },
+    {
+      "name": "Bullet_star_ice",
+      "value": -394140031
+    },
+    {
+      "name": "Bullet_sword_ulti",
+      "value": -360585087
+    },
+    {
+      "name": "Bullet_pea2",
+      "value": -327030143
+    },
+    {
+      "name": "Bullet_star_garlic",
+      "value": -293475199
+    },
+    {
+      "name": "Bullet_lunarEssence",
+      "value": -259920255
+    },
+    {
+      "name": "Bullet_pea_curse",
+      "value": -226365311
+    },
+    {
+      "name": "Bullet_star_holy",
+      "value": -192810367
+    },
+    {
+      "name": "Bullet_ultimateStar_solar",
+      "value": -159255423
+    },
+    {
+      "name": "Bullet_ultimateStar_lunar",
+      "value": -125700479
+    },
+    {
+      "name": "Bullet_ultimateMelon1",
+      "value": -92145535
+    },
+    {
+      "name": "Bullet_cactus_green",
+      "value": -58590591
+    },
+    {
+      "name": "Bullet_ultimateStar_lunar_fire",
+      "value": -25035647
+    },
+    {
+      "name": "Bullet_ultimateStar_solar_fire",
+      "value": 8584833
+    },
+    {
+      "name": "Bullet_lostMachine_red",
+      "value": 42074242
+    },
+    {
+      "name": "Bullet_puff_green",
+      "value": 75629186
+    },
+    {
+      "name": "Bullet_cabbage_magnet",
+      "value": 109184130
+    },
+    {
+      "name": "Bullet_cabbage_iron",
+      "value": 142739074
+    },
+    {
+      "name": "Bullet_cabbage_portal",
+      "value": 176294018
+    },
+    {
+      "name": "Bullet_ultimateJalaPea",
+      "value": 209848962
+    },
+    {
+      "name": "Bullet_dragonFlame",
+      "value": 243403906
+    },
+    {
+      "name": "Bullet_floatingFumeSpore",
+      "value": 276958850
+    },
+    {
+      "name": "Bullet_peaMelon",
+      "value": 310513794
+    },
+    {
+      "name": "Bullet_peaMelonHead",
+      "value": 344068738
+    },
+    {
+      "name": "Bullet_peaCabbage",
+      "value": 377623682
+    },
+    {
+      "name": "Bullet_peaCabbageHead",
+      "value": 411178626
+    },
+    {
+      "name": "Bullet_scaredyMelon",
+      "value": 67246210
+    }
+  ]
+}

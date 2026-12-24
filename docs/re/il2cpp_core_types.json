@@ -1,0 +1,58 @@
+{
+  "BoardData": [
+    "board",
+    "theSun",
+    "extraSun",
+    "zombieLevelDic"
+  ],
+  "BoardSpawner": [
+    "board",
+    "theWave",
+    "rowsSpawns",
+    "mowerSpawns"
+  ],
+  "MixData": [
+    "_recipes",
+    "_recipes_random",
+    "_parentNodes",
+    "BaseOfUltimatePlants"
+  ],
+  "SaveBoardData": [
+    "goldFlagSerial",
+    "goldLeaderSeenSerial",
+    "goldNormalTarget",
+    "goldSpTarget",
+    "goldNormalConsumedSerial",
+    "goldSpConsumedSerial",
+    "boardStatistics",
+    "sceneType",
+    "isBoardSaved",
+    "theBoardSun",
+    "theBoardMoney",
+    "theBoardPoints",
+    "theCurrentSurvivalRound",
+    "theEndlessSurvivalMaxRound",
+    "startTime",
+    "jigSawDatas"
+  ],
+  "NewPVZ.PlantFusionRecipes": [
+    "recipes"
+  ],
+  "NewPVZ.BoardSpawner": [
+    "mowerProtectionWaves",
+    "mowerStartWaves",
+    "board",
+    "spawnDatas",
+    "timeTillNextWave",
+    "currentWave",
+    "isWaitingForHugeWave",
+    "firstWaveTimer",
+    "waveInterval",
+    "hugeWaveTimer",
+    "maxWave",
+    "healthUpdater",
+    "currentHealth",
+    "currentSpawnHealth",
+    "updateInterval"
+  ]
+}
